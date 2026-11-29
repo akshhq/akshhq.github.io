@@ -89,7 +89,7 @@ B2B digital product catalogue built from scratch in 5 days for a **UAE medical e
 ---
 
 ### 🏠 Maurice Appliances — Official Website
-[![Live](https://img.shields.io/badge/Live-mauriceappliances.in-FFB400?style=flat-square&logo=apache&logoColor=black)](http://mauriceappliances.in/)
+[![Live](https://img.shields.io/badge/Live-aksh.is--a.dev%2FMaurice--Appliances-FFB400?style=flat-square&logo=apache&logoColor=black)](https://aksh.is-a.dev/Maurice-Appliances/)
 ![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&logo=php&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
 ![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)

@@ -7,523 +7,655 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-LCD74RSEEM');
 </script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aksh Kumar — Frontend & Web Developer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Aksh Kumar — Frontend &amp; Web Developer</title>
 <meta name="description" content="Aksh Kumar — B.Sc. Computer Science student at Keshav Mahavidyalaya, Delhi University. Frontend, web development, and data analytics portfolio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="media files/image.webp">
-<meta property="og:title" content="Aksh Kumar - Portfolio">
-<meta property="og:description" content="Portfolio">
-<meta property="og:image" content="media files/banner.webp">
+<link rel="icon" href="media files/AHQ_favicon.png">
+<meta property="og:title" content="Aksh Kumar — Portfolio">
+<meta property="og:description" content="Frontend, web development, and full-stack client systems built under AkshHQ.">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<!-- Floating Navigation -->
-<nav class="floating-nav">
-  <a href="#hero" class="nav-btn" data-tooltip="Home">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
-  </a>
-  <a href="#about" class="nav-btn" data-tooltip="About">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-  </a>
-  <a href="#experience" class="nav-btn" data-tooltip="Experience">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
-  </a>
-  <a href="#projects" class="nav-btn" data-tooltip="Projects">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
-  </a>
-  <a href="akshhq.html" class="nav-btn nav-btn-akshhq" data-tooltip="AkshHQ Studio">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
-  </a>
-  <a href="#contact" class="nav-btn" data-tooltip="Contact">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-  </a>
-</nav>
+<header class="site-header" id="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#hero">Aksh Kumar</a>
 
-<div id="main">
+    <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <line x1="4" y1="7" x2="20" y2="7"/>
+        <line x1="4" y1="12" x2="20" y2="12"/>
+        <line x1="4" y1="17" x2="20" y2="17"/>
+      </svg>
+    </button>
 
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
-    <div class="hero-content">
-      <div class="hero-img-box">
-        <div class="hero-bg-accent"></div>
-        <img src="profile.jpg" alt="Aksh Kumar" onerror="this.parentElement.style.display='none'">
+    <nav class="links" id="nav-links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Journey</a>
+      <a href="#projects">Projects</a>
+      <a href="akshhq.html">AkshHQ Studio</a>
+      <a href="#contact">Contact</a>
+      <a class="pill sm" href="aksh_resume.pdf" target="_blank" rel="noopener noreferrer" data-resume-trigger>Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero (non-graphic) -->
+  <section class="wrap hero" id="hero">
+    <div>
+      <p class="hero-eyebrow">
+        <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+        Computer Science Undergraduate · <a href="#experience">KMV, Delhi University</a>
+      </p>
+      <h1>Hey, I'm <span class="u">Aksh</span>.</h1>
+      <p class="intro">
+        Freelance Web Developer &amp; Founder at <a href="akshhq.html">AkshHQ</a> — building modern websites, D2C storefronts, and full-stack digital solutions.
+      </p>
+      <div class="row">
+        <a class="pill cobalt" href="#projects">Browse projects</a>
+        <a class="pill ghost" href="akshhq.html">Explore AkshHQ Studio →</a>
       </div>
-      <div class="hero-text">
-        <div class="kicker"><span class="line"></span> B.SC. Computer Science · KMV, DU</div>
-        <h1 class="hero-h1">I'M <span>AKSH KUMAR</span>.<br>FRONTEND & WEB DEVELOPER</h1>
-        <p class="hero-tagline">Third-year B.Sc. Computer Science student focused on frontend, web development, and data analytics, with production experience across freelance, open-source, and campus projects.</p>
-        <div class="hero-akshhq-cta">
-          <a href="akshhq.html" class="hero-akshhq-badge" title="Explore AkshHQ Studio & All Projects">
-            <span class="badge-dot"></span>
-            <span>AkshHQ Studio & All Projects</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
-          </a>
+
+      <div class="social-strip" aria-label="Quick profiles">
+        <a class="social-chip" href="https://github.com/akshhq" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="social-chip" href="https://www.linkedin.com/in/kumaraksh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a class="social-chip" href="mailto:kumaraksh1107@gmail.com">kumaraksh1107@gmail.com</a>
+        <a class="social-chip" href="tel:+919811252080">+91 98112 52080</a>
+        <a class="social-chip" href="aksh_resume.pdf" target="_blank" rel="noopener noreferrer" data-resume-trigger>View Resume</a>
+      </div>
+    </div>
+
+    <aside class="hero-panel" aria-label="Profile snapshot">
+      <div class="hero-panel-head">
+        <span>At a Glance</span>
+        <span>Aug 2024 — 2028</span>
+      </div>
+      <div class="snapshot-row">
+        <span class="snapshot-label">Role</span>
+        <span class="snapshot-val">Full-Stack &amp; Web Developer</span>
+      </div>
+      <div class="snapshot-row">
+        <span class="snapshot-label">Studio</span>
+        <a class="snapshot-val" href="akshhq.html">Founder @ AkshHQ →</a>
+      </div>
+      <div class="snapshot-row">
+        <span class="snapshot-label">Degree</span>
+        <a class="snapshot-val" href="#experience">B.Sc. CS · KMV, DU (7.23 CGPA)</a>
+      </div>
+      <div class="snapshot-row">
+        <span class="snapshot-label">Campus Roles</span>
+        <a class="snapshot-val" href="#experience">President, BLITZ · Hackers Cult · GFG</a>
+      </div>
+      <div class="snapshot-row">
+        <span class="snapshot-label">Location</span>
+        <span class="snapshot-val">Greater Delhi Area, India</span>
+      </div>
+    </aside>
+  </section>
+
+  <!-- Featured Studio Card -->
+  <section class="wrap reveal">
+    <div class="feature">
+      <div>
+        <p class="kicker">Digital Studio</p>
+        <h2>AkshHQ Studio</h2>
+        <p><strong>Client websites, D2C commerce, and full-stack systems.</strong> From B2B product catalogues shipped in 5 days to React + PostgreSQL platforms with Razorpay checkout.</p>
+        <p>Every engagement covers architecture, UI design, backend logic, SEO, and deployment handover.</p>
+        <div class="feature-actions">
+          <a class="pill" href="akshhq.html">Open AkshHQ showcase →</a>
+          <a class="pill ghost" href="#contact">Work together</a>
         </div>
-        <div class="hero-socials">
-          <a href="https://github.com/akshhq" target="_blank" class="social-link" title="GitHub">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+      </div>
+
+      <div class="feature-visual" aria-label="Selected AkshHQ live deployments">
+        <div class="fv-top">
+          <span>Shipped under AkshHQ</span>
+          <a href="akshhq.html" style="text-decoration: none; color: var(--peach);">All Works →</a>
+        </div>
+        <div class="fv-list">
+          <a class="fv-row" href="akshhq.html#himroots">
+            <div>
+              <div class="fv-name">Himroots Wellness</div>
+              <div class="fv-sub">React 19 · TypeScript · Supabase · Razorpay</div>
+            </div>
+            <span class="fv-tag">Preview</span>
           </a>
-          <a href="https://aksh.is-a.dev" target="_blank" class="social-link" title="Portfolio Website" rel="noopener noreferrer">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15 15 0 0 1 0 20"></path><path d="M12 2a15 15 0 0 0 0 20"></path></svg>
+          <a class="fv-row" href="akshhq.html#guchhi">
+            <div>
+              <div class="fv-name">Guchhi Himalayan Produce</div>
+              <div class="fv-sub">Node.js · PostgreSQL · Prisma · Redis</div>
+            </div>
+            <span class="fv-tag live">Live</span>
           </a>
-          <a href="https://www.linkedin.com/in/kumaraksh" target="_blank" class="social-link" title="LinkedIn" rel="noopener noreferrer">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          <a class="fv-row" href="akshhq.html#maurice">
+            <div>
+              <div class="fv-name">Maurice Appliances</div>
+              <div class="fv-sub">PHP 8 SSR · 108 Products · GSAP + Lenis</div>
+            </div>
+            <span class="fv-tag live">Live</span>
           </a>
-          <a href="mailto:akshkworks@gmail.com" class="social-link" title="Email">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-          </a>
-          <a href="tel:+919811252080" class="social-link" title="Phone">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-          </a>
-          <a href="aksh_resume.pdf" class="social-link" title="Resume" target="_blank" rel="noopener noreferrer">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"/><path d="M16 13l-4 4-2-2"/></svg>
+          <a class="fv-row" href="akshhq.html#boatlink">
+            <div>
+              <div class="fv-name">Boat Link Medical (UAE)</div>
+              <div class="fv-sub">120+ SKUs · Zero-reload JS Filters</div>
+            </div>
+            <span class="fv-tag live">Live</span>
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- About Section -->
-  <section id="about">
-    <div class="sec-title-container reveal">
-      <h2 class="sec-bg-text">RESUME</h2>
-      <h2 class="sec-title">ABOUT <span>ME</span></h2>
+  <!-- About & Skills -->
+  <section class="wrap sec" id="about" aria-labelledby="about-title">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="about-title">About &amp; Stack</h2>
+        <p>Third-year CS undergraduate combining frontend craft, backend reliability, and practical data tooling.</p>
+      </div>
     </div>
-    
+
     <div class="about-grid">
-      <div class="about-text reveal">
-        <div class="glass-card">
-          <p>I'm a third-year B.Sc. Computer Science student at Keshav Mahavidyalaya, Delhi University, focused on frontend, web development, and data analytics roles.</p>
-          <p>I build responsive UI, REST API-driven applications, and data-focused tools using HTML, CSS, JavaScript, Python, SQL, and modern development workflows.</p>
-          <p>I've shipped live freelance, open-source, and campus projects independently under AkshHQ, including a B2B site, a Windows desktop app, and a college fest website.</p>
+      <div class="card-panel about-copy reveal">
+        <p>I'm currently pursuing a <strong>B.Sc. in Computer Science</strong> at <a href="#experience">Keshav Mahavidyalaya, University of Delhi</a> (expected graduation 2028), while serving as <strong>President at BLITZ</strong>, The Computer Science Society, and Student Leader at Hackers Cult.</p>
+        <p>Previously, I served for two years across student and social-impact organizations — as <strong>Joint Secretary at Project Sukh</strong>, <strong>Sub-Head of Social Media at Voice of Youth Delhi</strong>, and <strong>Treasurer at NSS</strong>, strengthening my skills in team coordination, communications, and financial accountability.</p>
+        <p>Beyond academics and leadership, I founded and run <a href="akshhq.html">AkshHQ</a>, building modern, user-focused websites, <a href="#projects">B2B catalogues, D2C storefronts, and full-stack software systems</a>.</p>
+      </div>
+
+      <div class="reveal">
+        <div class="skills-stack">
+          <div class="skill-group">
+            <h3>Languages &amp; Web</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>APIs &amp; Full-Stack</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Full-Stack Development</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Data &amp; Tooling</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">NumPy</span>
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">Matplotlib</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">Jupyter</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Design &amp; UX</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Responsive UI</span>
+              <span class="skill-tag">Mobile-First</span>
+              <span class="skill-tag">SEO Basics</span>
+              <span class="skill-tag">Product UI</span>
+              <span class="skill-tag">Logo Design</span>
+            </div>
+          </div>
+
+          <div class="skill-group wide">
+            <h3>Core CS Foundations</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">DSA</span>
+              <span class="skill-tag">OOP</span>
+              <span class="skill-tag">DBMS</span>
+              <span class="skill-tag">Dynamic Programming</span>
+            </div>
+          </div>
+        </div>
+        <p class="skills-hint">Tip: Hover or tap a highlighted skill pill to spotlight matching projects below. <span id="skills-jump"></span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey: Experience & Education -->
+  <section class="wrap sec" id="experience" aria-labelledby="journey-title">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="journey-title">Experience &amp; Education</h2>
+        <p>Engineering internships, independent client practice, campus leadership, and community service.</p>
+      </div>
+    </div>
+
+    <div class="journey-grid">
+      <div class="reveal">
+        <h3 class="journey-col-title">Experience</h3>
+        <div class="timeline-list">
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Founder &amp; Web Developer</h4>
+              <span class="t-date">Apr 2026 — Present</span>
+            </div>
+            <div class="t-org"><a href="akshhq.html">AkshHQ · Delhi, India →</a></div>
+            <p class="t-summary">Building and shipping client platforms — <a href="https://him-roots.vercel.app/" target="_blank" rel="noopener noreferrer">Himroots Wellness</a>, <a href="https://aksh.is-a.dev/Maurice-Appliances/" target="_blank" rel="noopener noreferrer">Maurice Appliances</a>, <a href="https://guchhi.in/" target="_blank" rel="noopener noreferrer">Guchhi</a>, <a href="https://boatlinkmed.com/" target="_blank" rel="noopener noreferrer">Boat Link</a>, <a href="https://aksh.is-a.dev/Maurice-solar/" target="_blank" rel="noopener noreferrer">Maurice Solar</a>, and <a href="akshhq.html#brahmnmitra">Brahmnmitra</a>.</p>
+            <details class="t-details">
+              <summary>Roles &amp; responsibilities</summary>
+              <ul>
+                <li><strong>Founder</strong> (Apr 2026 — Present, Delhi) &amp; <strong>Web Developer</strong> (Apr 2026 — Present, India) at <a href="akshhq.html">AkshHQ</a>.</li>
+                <li>Owning system architecture, UI/UX design, database schemas, Razorpay payment verification, automated fulfillment workflows, and deployment handover.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">President</h4>
+              <span class="t-date">Aug 2026 — Present</span>
+            </div>
+            <div class="t-org"><a href="https://akshhq.github.io/tryst/" target="_blank" rel="noopener noreferrer">BLITZ, The Computer Science Society · KMV, DU ↗</a></div>
+            <p class="t-summary">Leading the CS society across technical, PR, and event wings (1 yr 3 mos total tenure), including the <a href="https://akshhq.github.io/tryst/" target="_blank" rel="noopener noreferrer">annual fest portal</a>.</p>
+            <details class="t-details">
+              <summary>Society progression</summary>
+              <ul>
+                <li><strong>President</strong> (Aug 2026 — Present): Leading society initiatives, hackathons, and student-facing web portals.</li>
+                <li><strong>Head of Public Relations</strong> (Jan 2026 — Aug 2026): Directed outreach, branding, and inter-college communications.</li>
+                <li><strong>Senior Executive</strong> (Sep 2025 — Aug 2026): Supported technical events, workshops, and fest execution.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Student Leader</h4>
+              <span class="t-date">Jul 2026 — Present</span>
+            </div>
+            <div class="t-org">Hackers Cult · KMV, University of Delhi</div>
+            <p class="t-summary">Representing Hackers Cult at Keshav Mahavidyalaya and building a thriving student tech community.</p>
+            <details class="t-details">
+              <summary>Community responsibilities</summary>
+              <ul>
+                <li>Primary point of contact between Hackers Cult and students at KMV, DU.</li>
+                <li>Promoting hackathons, workshops, technical events, and awareness campaigns while gathering student feedback.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Campus Representative (Campus Mantri)</h4>
+              <span class="t-date">Jun 2026 — Present</span>
+            </div>
+            <div class="t-org"><a href="https://www.geeksforgeeks.org/" target="_blank" rel="noopener noreferrer">GeeksforGeeks ↗</a> · KMV, University of Delhi</div>
+            <p class="t-summary">Official Campus Representative promoting coding, placements, and GATE preparation resources for 1,000+ students.</p>
+            <details class="t-details">
+              <summary>Campus initiatives</summary>
+              <ul>
+                <li>Organizing technical events, workshops, and campus engagement activities at Keshav Mahavidyalaya.</li>
+                <li>Promoting educational initiatives and connecting students with GeeksforGeeks learning opportunities.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Student Representative · Election Grievance Committee</h4>
+              <span class="t-date">Sep 2026 — Oct 2026</span>
+            </div>
+            <div class="t-org">Keshav Mahavidyalaya — University of Delhi</div>
+            <p class="t-summary">Served as student representative on the college Election Grievance Committee.</p>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Senior Manager</h4>
+              <span class="t-date">Jul 2026 — Oct 2026</span>
+            </div>
+            <div class="t-org">Panchami Group Pvt. Ltd · Delhi, India</div>
+            <p class="t-summary">Managed operations and cross-functional coordination across a 4-month tenure.</p>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Frontend Developer Intern</h4>
+              <span class="t-date">Jul 2026</span>
+            </div>
+            <div class="t-org">InternSpark</div>
+            <p class="t-summary">Built responsive and interactive web applications through milestone-based tasks and mentor-led training.</p>
+            <details class="t-details">
+              <summary>Internship scope</summary>
+              <ul>
+                <li>Completed real-world frontend assignments and hands-on technical training.</li>
+                <li>Strengthened frontend engineering, problem-solving, and UI implementation best practices.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Full Stack Development Intern</h4>
+              <span class="t-date">Jun 2026 — Jul 2026</span>
+            </div>
+            <div class="t-org"><a href="https://decodelabs.tech" target="_blank" rel="noopener noreferrer">Decode Labs ↗</a></div>
+            <p class="t-summary">Developed web applications using modern frontend and backend technologies in mentor-led sprints.</p>
+            <details class="t-details">
+              <summary>Key outcomes</summary>
+              <ul>
+                <li>Delivered assigned milestones on full-stack architecture and REST API design across a 2-month tenure.</li>
+                <li>Awarded Certificate of Completion and Letter of Recommendation.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Treasurer &amp; Video Editor</h4>
+              <span class="t-date">Nov 2024 — Jul 2026</span>
+            </div>
+            <div class="t-org">National Service Scheme (NSS) · KMV, Delhi</div>
+            <p class="t-summary">1 yr 9 mos across financial stewardship and media production for community service drives.</p>
+            <details class="t-details">
+              <summary>Role progression</summary>
+              <ul>
+                <li><strong>Treasurer</strong> (Jul 2025 — Jul 2026): Managed chapter funds, financial records, and event budgeting.</li>
+                <li><strong>Member | Video Editor</strong> (Nov 2024 — Jul 2025): Produced event coverage and awareness media.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Joint Secretary &amp; HoD Video Editing</h4>
+              <span class="t-date">Dec 2024 — Jun 2026</span>
+            </div>
+            <div class="t-org">Project Sukh — NPO (Feed the Unfed)</div>
+            <p class="t-summary">1 yr 7 mos co-leading operations, volunteer logistics, and last-mile food distribution drives.</p>
+            <details class="t-details">
+              <summary>Role progression</summary>
+              <ul>
+                <li><strong>Joint Secretary</strong> (Jul 2025 — Jun 2026): Co-led NPO operations and field volunteer coordination.</li>
+                <li><strong>Head of Department, Video Editing</strong> (Dec 2024 — Jul 2025): Led video storytelling for food drives.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Sub-Head, Social Media &amp; Volunteer</h4>
+              <span class="t-date">Jan 2025 — Jun 2026</span>
+            </div>
+            <div class="t-org">Voice of Youth Delhi — NGO</div>
+            <p class="t-summary">1 yr 6 mos driving digital outreach, educational centre sessions, and community kit drives.</p>
+            <details class="t-details">
+              <summary>Role progression</summary>
+              <ul>
+                <li><strong>Sub-Head, Social Media</strong> (Jul 2025 — Jun 2026): Managed content initiatives and awareness campaigns.</li>
+                <li><strong>Volunteer</strong> (Jan 2025 — Jun 2026): Led student sessions on mental health, self-care, and community drives.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Freelance Editor</h4>
+              <span class="t-date">Feb 2025 — Sep 2025</span>
+            </div>
+            <div class="t-org"><a href="Editing/index.html">Freelance Video Editing →</a></div>
+            <p class="t-summary">8 months delivering video editing and post-production projects for independent clients.</p>
+          </article>
         </div>
       </div>
-      
-      <div class="skills-container reveal">
-        <div class="skill-box">
-          <h4>Languages & Web</h4>
-          <div class="skill-tags">
-            <span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span><span class="skill-tag">JavaScript</span><span class="skill-tag">Python</span><span class="skill-tag">C++</span><span class="skill-tag">SQL</span>
-          </div>
-        </div>
-        <div class="skill-box">
-          <h4>APIs & Backend</h4>
-          <div class="skill-tags">
-            <span class="skill-tag">REST APIs</span><span class="skill-tag">Node.js</span><span class="skill-tag">React</span>
-          </div>
-        </div>
-        <div class="skill-box">
-          <h4>Data & Tools</h4>
-          <div class="skill-tags">
-            <span class="skill-tag">NumPy</span><span class="skill-tag">Pandas</span><span class="skill-tag">Matplotlib</span><span class="skill-tag">MySQL</span><span class="skill-tag">Git</span><span class="skill-tag">GitHub</span><span class="skill-tag">Jupyter</span>
-          </div>
-        </div>
-        <div class="skill-box">
-          <h4>Design & UX</h4>
-          <div class="skill-tags">
-            <span class="skill-tag">Responsive UI</span><span class="skill-tag">Mobile-First</span><span class="skill-tag">SEO Basics</span><span class="skill-tag">Product UI</span><span class="skill-tag">Logo Design</span>
-          </div>
-        </div>
-        <div class="skill-box">
-          <h4>Core Concepts</h4>
-          <div class="skill-tags">
-            <span class="skill-tag">DSA</span><span class="skill-tag">OOP</span><span class="skill-tag">DBMS</span><span class="skill-tag">DP</span>
-          </div>
+
+      <div class="reveal">
+        <h3 class="journey-col-title">Education</h3>
+        <div class="timeline-list">
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">B.Sc. Computer Science</h4>
+              <span class="t-date">Aug 2024 — 2028</span>
+            </div>
+            <div class="t-org">Keshav Mahavidyalaya — University of Delhi</div>
+            <p class="t-summary">Current CGPA: <strong>7.23 / 10</strong> (through 4th semester). Focus on software engineering, algorithms, and data analytics.</p>
+          </article>
+
+          <article class="t-card">
+            <div class="t-top">
+              <h4 class="t-role">Class XII – CBSE Board (Non-Med)</h4>
+              <span class="t-date">2023 — 2024</span>
+            </div>
+            <div class="t-org">Sachdeva Public School, Sector-13 Rohini</div>
+            <p class="t-summary">Completed senior secondary education with Physics, Chemistry, and Mathematics.</p>
+          </article>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- EXPERIENCE & EDUCATION -->
-  <section id="experience">
-    <div class="sec-title-container reveal">
-      <h2 class="sec-bg-text">HISTORY</h2>
-      <h2 class="sec-title">MY <span>JOURNEY</span></h2>
-    </div>
-
-    <div class="timeline">
-      <!-- Experience Column -->
-      <div class="timeline-col reveal">
-        <h3>Experience</h3>
-        
-        <div class="timeline-item">
-          <div class="timeline-icon"></div>
-          <span class="timeline-date">Jan 2025 — Present</span>
-          <h4 class="timeline-title">President</h4>
-          <div class="timeline-org">Blitz · Keshav Mahavidyalaya</div>
-          <ul style="margin: 0; padding-left: 20px;">
-            <li class="timeline-desc" style="margin-bottom: 4px;">Leading the society and executive council across technical, design, event management, and PR wings to organize flagship annual tech fests, hackathons, and technical workshops.</li>
-            <li class="timeline-desc" style="margin-bottom: 4px;">Spearheading digital initiatives and overseeing front-end development and maintenance for student-facing web portals actively used by 1,000+ students.</li>
-            <li class="timeline-desc" style="margin-bottom: 4px;">Directing society operations, cross-functional team coordination, and student engagement initiatives across campus.</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-icon"></div>
-          <span class="timeline-date">June 2026 — Dec 2026</span>
-          <h4 class="timeline-title">Campus Mantri — Official Campus Representative</h4>
-          <div class="timeline-org">GeeksforGeeks · KMV, University of Delhi</div>
-          <p class="timeline-desc" style="font-style: italic; margin-bottom: 0.5rem;">Appointed by Sandeep Jain (Founder & CEO, GFG) · 6-month tenure</p>
-          <ul style="margin: 0; padding-left: 20px;">
-            <li class="timeline-desc" style="margin-bottom: 4px;">Serving as the primary liaison between GeeksforGeeks and the student community at Keshav Mahavidyalaya — promoting GFG initiatives, resources, and platforms across campus.</li>
-            <li class="timeline-desc" style="margin-bottom: 4px;">Organising campus-level coding events, workshops, and activities to drive student engagement with technical learning and competitive programming.</li>
-            <li class="timeline-desc" style="margin-bottom: 4px;">Acting as brand ambassador for GFG at KMV — building awareness of courses, practice platforms, and career resources among 1,000+ students.</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-icon"></div>
-          <span class="timeline-date">June 2026 — July 2026 · Completed</span>
-          <h4 class="timeline-title">Full Stack Development Intern</h4>
-          <div class="timeline-org"><a href="https://decodelabs.tech" class="timeline-org-link" target="_blank" rel="noopener noreferrer">Decode Labs</a></div>
-          <p class="timeline-desc">Remote internship · Full Stack Development track · Govt-registered tech enterprise.</p>
-          <p class="timeline-desc">Worked on full-stack web development projects using HTML, CSS, JavaScript, and Python, delivering assigned milestones within sprint timelines in a structured, mentor-led remote environment.</p>
-          <p class="timeline-desc">Completed hands-on modules on full-stack architecture, REST API design, and industry-standard development workflows; awarded Certificate of Completion and Letter of Recommendation.</p>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-icon"></div>
-          <span class="timeline-date">May 2026 — Present</span>
-          <h4 class="timeline-title">Freelance Web Developer</h4>
-          <div class="timeline-org"><a href="akshhq.html" class="timeline-org-link">AkshHQ (Independent Digital Studio) →</a></div>
-          <p class="timeline-desc" style="font-style: italic; margin-bottom: 0.5rem;">Operating under trade name AkshHQ · Studio: <a href="akshhq.html" style="color: var(--accent); text-decoration: none;">aksh.is-a.dev/akshhq</a></p>
-          <ul style="margin: 0; padding-left: 20px;">
-            <li class="timeline-desc" style="margin-bottom: 4px;">Delivering production client & e-commerce platforms under AkshHQ — including Himroots Wellness (luxury Sea Buckthorn e-commerce & botanical archive), Maurice Appliances (appliance brand SSR catalogue), Guchhi (wild-harvested Himalayan ecommerce), and Boat Link (UAE B2B medical supply catalogue) — with travel (Brahmnmitra) and clean-tech solar (Maurice Solar) platforms in active development.</li>
-            <li class="timeline-desc" style="margin-bottom: 4px;">Managing end-to-end client relationships independently — from system architecture, UI/UX design, and database schema to payment gateway integrations (Razorpay), automated order fulfillment workflows, and post-launch maintenance.</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-icon"></div>
-          <span class="timeline-date">2024 — 2026</span>
-          <h4 class="timeline-title">Joint Secretary & Field Volunteer</h4>
-          <div class="timeline-org">Project Sukh — NPO (Feed the Unfed)</div>
-          <p class="timeline-desc">Co-leading operations for a food distribution NPO working toward the mission of feeding the underprivileged — actively participating as an on-field volunteer in food distribution drives, coordinating logistics, volunteer teams, and last-mile delivery to those in need.</p>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-icon"></div>
-          <span class="timeline-date">2025 — 2026</span>
-          <h4 class="timeline-title">Social Media Sub-Head & Ground Volunteer</h4>
-          <div class="timeline-org">Voice of Youth, Delhi — NGO</div>
-          <ul style="margin: 0; padding-left: 20px;">
-            <li class="timeline-desc" style="margin-bottom: 4px;">Contributing to a student-led NGO founded by two slum dwellers to empower underprivileged children into mainstream society — visiting educational centres to conduct sessions on mental health, self-care, and real-life challenges; supported women entrepreneur empowerment workshops and drives distributing sports and stationery kits.</li>
-            <li class="timeline-desc" style="margin-bottom: 4px;">Managing social media presence and digital outreach — designing content, running awareness campaigns, and growing platform visibility to amplify the NGO's community impact.</li>
-          </ul>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-icon"></div>
-          <span class="timeline-date">2024 — 2026</span>
-          <h4 class="timeline-title">Treasurer</h4>
-          <div class="timeline-org">National Service Scheme (NSS) · KMV</div>
-          <p class="timeline-desc">Managing database and funds, maintaining financial records, and overseeing budgeting for NSS chapter events and community service drives at Keshav Mahavidyalaya.</p>
-        </div>
+  <!-- Projects (Curated 4 on Main Site) -->
+  <section class="wrap sec" id="projects" aria-labelledby="projects-title">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="projects-title">Selected Projects</h2>
+        <p>A curated highlight of shipped work — check all projects, client builds, and more on <a href="akshhq.html">AkshHQ</a>.</p>
       </div>
-
-      <!-- Education Column -->
-      <div class="timeline-col reveal">
-        <h3>Education</h3>
-        
-        <div class="timeline-item">
-          <div class="timeline-icon"></div>
-          <span class="timeline-date">2024 — 2028</span>
-          <h4 class="timeline-title">B.Sc. Computer Science</h4>
-          <div class="timeline-org">Keshav Mahavidyalaya — DU</div>
-          <p class="timeline-desc">Current CGPA: 7.23 / 10 (till 4th semester).</p>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-icon"></div>
-          <span class="timeline-date">2024</span>
-          <h4 class="timeline-title">Class XII – PCM, CBSE</h4>
-          <div class="timeline-org">Sachdeva Public School, Rohini</div>
-          <p class="timeline-desc">Completed schooling with a PCM focus.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="sec-title-container reveal">
-      <h2 class="sec-bg-text">WORKS</h2>
-      <h2 class="sec-title">MY <span>PORTFOLIO</span></h2>
     </div>
 
     <div class="projects-grid">
-      <div class="glass-card proj-card reveal">
-        <div class="proj-num">01</div>
-        <div class="proj-client-badge">AkshHQ · Freelance</div>
-        <h4 class="proj-title">Boat Link Medical Equipment Website</h4>
-        <div class="proj-tags">
-          <span class="proj-tag">HTML5</span><span class="proj-tag">CSS3</span><span class="proj-tag">JavaScript</span>
+      <!-- 01: Himroots -->
+      <article class="proj-card reveal" id="himroots-card" data-categories="studio ecommerce">
+        <div class="proj-head">
+          <div class="proj-head-left">
+            <span class="status-pill dev"><span class="status-dot"></span>Preview · Flagship</span>
+          </div>
+          <a class="domain-link" href="https://him-roots.vercel.app/" target="_blank" rel="noopener noreferrer">him-roots.vercel.app ↗</a>
         </div>
-        <ul class="proj-desc-list">
-          <li><b>B2B Catalogue:</b> Built from scratch in 5 days for a UAE trading company (120+ products across 15 categories).</li>
-          <li><b>Client-Side Filters:</b> Custom search and division-filtering in JS without page reloads.</li>
-          <li><b>Interactive Modals:</b> Custom product details display with integrated direct WhatsApp enquiry buttons.</li>
-          <li><b>Handover Package:</b> Complete logo design, on-page SEO optimization, domain/hosting setup, and delivery.</li>
-        </ul>
-        <div class="proj-links">
-          <a href="https://boatlinkmed.com/" target="_blank">Live Link</a>
+        <div class="proj-body">
+          <div class="meta"><span class="num">01</span><span><a href="akshhq.html#himroots">AkshHQ · Under Development</a></span></div>
+          <h3 class="proj-title"><a href="https://him-roots.vercel.app/" target="_blank" rel="noopener noreferrer">Himroots — High-Himalayan Sea Buckthorn Platform</a></h3>
+          <p class="proj-metric-line">React 19 + Supabase · D2C commerce + 7-chapter botanical monograph</p>
+          <p class="proj-summary"><strong>Eco-luxury D2C platform &amp; botanical archive</strong> for wild-foraged <i>Hippophae rhamnoides</i> formulations from Ladakh and Spiti.</p>
+          <details class="proj-how">
+            <summary>Engineering highlights</summary>
+            <ul>
+              <li><strong>Modern SPA:</strong> React 19, TypeScript, Vite 8, React Router v7, Tailwind CSS v4, and persistent Zustand cart.</li>
+              <li><strong>Secure Backend:</strong> Node.js + Express with DB price verification, Supabase PostgreSQL, and HMAC-SHA256 Razorpay verification.</li>
+              <li><strong>Botanical Monograph:</strong> 7-chapter illustrated archive (<code>/about-sea-buckthorn</code>) with single-logo hero-to-nav transition.</li>
+            </ul>
+          </details>
+          <div class="stack-row">
+            <span>React 19</span><span>TypeScript</span><span>Tailwind v4</span><span>Node.js</span><span>Supabase</span><span>Razorpay</span>
+          </div>
+          <div class="proj-actions">
+            <a class="pill sm cobalt" href="https://him-roots.vercel.app/" target="_blank" rel="noopener noreferrer">Live Preview ↗</a>
+            <a class="pill sm ghost" href="akshhq.html#himroots">Case Study →</a>
+          </div>
         </div>
-      </div>
+      </article>
 
-      <div class="glass-card proj-card reveal">
-        <div class="proj-num">02</div>
-        <h4 class="proj-title">College Fest Website</h4>
-        <div class="proj-tags">
-          <span class="proj-tag">HTML/CSS</span><span class="proj-tag">JavaScript</span><span class="proj-tag">UI/UX</span>
+      <!-- 02: Guchhi -->
+      <article class="proj-card reveal" data-categories="studio ecommerce">
+        <div class="proj-head">
+          <div class="proj-head-left">
+            <span class="status-pill"><span class="status-dot"></span>Live · E-Commerce</span>
+          </div>
+          <a class="domain-link" href="https://guchhi.in/" target="_blank" rel="noopener noreferrer">guchhi.in ↗</a>
         </div>
-        <ul class="proj-desc-list">
-          <li><b>Solo Development:</b> Designed and shipped the official annual fest hub solo in under 3 weeks.</li>
-          <li><b>Dynamic Schedule:</b> Live registration portals, scheduling updates, and official event branding.</li>
-          <li><b>Layout Optimization:</b> Reduced content-update effort by 50% for non-technical team members.</li>
-        </ul>
-        <div class="proj-links">
-          <a href="https://github.com/akshhq/tryst" target="_blank">Source Code</a>
-          <a href="https://akshhq.github.io/tryst/" target="_blank">Live Demo</a>
+        <div class="proj-body">
+          <div class="meta"><span class="num">02</span><span><a href="akshhq.html#guchhi">AkshHQ · Freelance</a></span></div>
+          <h3 class="proj-title"><a href="https://guchhi.in/" target="_blank" rel="noopener noreferrer">Guchhi — Wild-Foraged Himalayan Ecommerce</a></h3>
+          <p class="proj-metric-line">Full D2C stack · PostgreSQL · Prisma · Redis · Razorpay</p>
+          <p class="proj-summary"><strong>Artisanal D2C storefront</strong> for wild-harvested Himalayan produce with provenance maps and verified Razorpay checkout.</p>
+          <details class="proj-how">
+            <summary>Engineering highlights</summary>
+            <ul>
+              <li><strong>Production Backend:</strong> Node.js/Express/TypeScript API with Prisma ORM, PostgreSQL, Redis sessions, and rotating JWT refresh tokens.</li>
+              <li><strong>Payments &amp; Commerce:</strong> HMAC-SHA256 Razorpay verification, guest cart reconciliation, COD, Cloudinary media, and Swagger docs.</li>
+            </ul>
+          </details>
+          <div class="stack-row">
+            <span>Node.js</span><span>PostgreSQL</span><span>Vanilla JS</span><span>Razorpay</span><span>Redis</span>
+          </div>
+          <div class="proj-actions">
+            <a class="pill sm cobalt" href="https://guchhi.in/" target="_blank" rel="noopener noreferrer">Live Site ↗</a>
+            <a class="pill sm ghost" href="akshhq.html#guchhi">Case Study</a>
+          </div>
         </div>
-      </div>
+      </article>
 
-      <div class="glass-card proj-card reveal">
-        <div class="proj-num">03</div>
-        <h4 class="proj-title">ActivityProfiler-Desktop</h4>
-        <div class="proj-tags">
-          <span class="proj-tag">Python</span><span class="proj-tag">Tkinter</span><span class="proj-tag">SQLite</span>
+      <!-- 03: Boat Link -->
+      <article class="proj-card reveal" data-categories="studio">
+        <div class="proj-head">
+          <div class="proj-head-left">
+            <span class="status-pill"><span class="status-dot"></span>Live · UAE B2B</span>
+          </div>
+          <a class="domain-link" href="https://boatlinkmed.com/" target="_blank" rel="noopener noreferrer">boatlinkmed.com ↗</a>
         </div>
-        <ul class="proj-desc-list">
-          <li><b>Privacy-First:</b> Tracks Windows application & browser usage locally with zero cloud dependencies.</li>
-          <li><b>Architecture:</b> Built using Python, Tkinter GUI, SQLite DB, and packaged as one-click installer.</li>
-          <li><b>Analytics:</b> Matplotlib-driven data charts and CSV export option for weekly breakdowns.</li>
-        </ul>
-        <div class="proj-links">
-          <a href="https://github.com/akshhq/ActivityProfiler-Desktop" target="_blank">View Source</a>
+        <div class="proj-body">
+          <div class="meta"><span class="num">03</span><span><a href="akshhq.html#boatlink">AkshHQ · Freelance</a></span></div>
+          <h3 class="proj-title"><a href="https://boatlinkmed.com/" target="_blank" rel="noopener noreferrer">Boat Link Medical Equipment Website</a></h3>
+          <p class="proj-metric-line">120+ SKUs across 15 medical divisions · built in 5 days</p>
+          <p class="proj-summary"><strong>Zero-reload B2B catalogue</strong> built from scratch for a UAE medical equipment trading firm.</p>
+          <details class="proj-how">
+            <summary>Engineering highlights</summary>
+            <ul>
+              <li><strong>Client-Side Filters:</strong> Instant division filtering and text search in JS without page reloads.</li>
+              <li><strong>Interactive RFQ Modals:</strong> Spec lightboxes with direct WhatsApp enquiry dispatch.</li>
+              <li><strong>Full Handover:</strong> Brand logo design, on-page SEO, domain DNS, and hosting deployment.</li>
+            </ul>
+          </details>
+          <div class="stack-row">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>WhatsApp RFQ</span>
+          </div>
+          <div class="proj-actions">
+            <a class="pill sm cobalt" href="https://boatlinkmed.com/" target="_blank" rel="noopener noreferrer">Live Site ↗</a>
+            <a class="pill sm ghost" href="akshhq.html#boatlink">Case Study</a>
+          </div>
         </div>
-      </div>
+      </article>
 
-      <div class="glass-card proj-card reveal">
-        <div class="proj-num">04</div>
-        <h4 class="proj-title">ResQNet</h4>
-        <div class="proj-tags">
-          <span class="proj-tag">FastAPI</span><span class="proj-tag">WebSockets</span><span class="proj-tag">Leaflet.js</span>
+      <!-- 04: ResQNet -->
+      <article class="proj-card reveal" data-categories="engineering">
+        <div class="proj-head">
+          <div class="proj-head-left">
+            <span class="status-pill oss"><span class="status-dot"></span>Open Source · Real-Time</span>
+          </div>
+          <a class="domain-link" href="https://github.com/akshhq/resqnet" target="_blank" rel="noopener noreferrer">github.com/akshhq ↗</a>
         </div>
-        <ul class="proj-desc-list">
-          <li><b>Real-Time System:</b> FastAPI & WebSocket backend supporting high-frequency GPS tracking updates.</li>
-          <li><b>Interactive Map:</b> Dynamic Leaflet.js map visualization for the central responder dashboard.</li>
-          <li><b>Escalation Engine:</b> 3-tier risk classification with automated time-based alert levels (30s/90s).</li>
-        </ul>
-        <div class="proj-links">
-          <a href="https://github.com/akshhq/resqnet" target="_blank">View Source</a>
+        <div class="proj-body">
+          <div class="meta"><span class="num">04</span><span><a href="akshhq.html#resqnet">Real-Time System</a></span></div>
+          <h3 class="proj-title"><a href="https://github.com/akshhq/resqnet" target="_blank" rel="noopener noreferrer">ResQNet</a></h3>
+          <p class="proj-metric-line">30s / 90s risk tiers · WebSocket GPS + Leaflet.js</p>
+          <p class="proj-summary"><strong>Emergency responder platform</strong> pairing a FastAPI WebSocket backend with live geospatial telemetry.</p>
+          <details class="proj-how">
+            <summary>Engineering highlights</summary>
+            <ul>
+              <li><strong>Real-Time Stream:</strong> High-frequency GPS updates over persistent WebSockets.</li>
+              <li><strong>Escalation Engine:</strong> 3-tier risk classification with automated 30s and 90s alert thresholds.</li>
+            </ul>
+          </details>
+          <div class="stack-row">
+            <span>FastAPI</span><span>WebSockets</span><span>Leaflet.js</span><span>REST APIs</span>
+          </div>
+          <div class="proj-actions">
+            <a class="pill sm cobalt" href="https://github.com/akshhq/resqnet" target="_blank" rel="noopener noreferrer">View Source ↗</a>
+            <a class="pill sm ghost" href="akshhq.html#resqnet">Details →</a>
+          </div>
         </div>
-      </div>
-
-      <div class="glass-card proj-card reveal">
-        <div class="proj-num">05</div>
-        <div class="proj-client-badge">AkshHQ · Freelance</div>
-        <h4 class="proj-title">Maurice Appliances — Official Website</h4>
-        <div class="proj-tags">
-          <span class="proj-tag">PHP 8</span><span class="proj-tag">GSAP</span><span class="proj-tag">Vanilla JS</span><span class="proj-tag">JSON DB</span>
-        </div>
-        <ul class="proj-desc-list">
-          <li><b>Full-Stack SSR:</b> Designed & shipped the official marketing + B2C catalogue site for a BIS/ISO-certified Indian home-appliance brand (108 products, 11 categories).</li>
-          <li><b>No-DB Architecture:</b> All products served from a versioned JSON flat-file via PHP 8 — no SQL required, zero rebuild needed for content updates.</li>
-          <li><b>Rich Animations:</b> GSAP, Lenis smooth-scroll, SplitType, and Lottie animations integrated with a fully PWA-enabled, Schema.org SEO setup.</li>
-          <li><b>Full Handover:</b> Live on Hostinger Apache; includes dealer portal, contact/career/newsletter forms, and WhatsApp Business API integration.</li>
-        </ul>
-        <div class="proj-links">
-          <a href="http://mauriceappliances.in/" target="_blank" rel="noopener noreferrer">Live Site</a>
-        </div>
-      </div>
-
-      <div class="glass-card proj-card reveal">
-        <div class="proj-num">06</div>
-        <div class="proj-client-badge">AkshHQ · Freelance</div>
-        <h4 class="proj-title">Guchhi — Wild-Foraged Himalayan Ecommerce</h4>
-        <div class="proj-tags">
-          <span class="proj-tag">Vanilla JS</span><span class="proj-tag">Node.js</span><span class="proj-tag">PostgreSQL</span><span class="proj-tag">Razorpay</span>
-        </div>
-        <ul class="proj-desc-list">
-          <li><b>Premium Ecommerce:</b> End-to-end platform for wild-harvested Himalayan produce (Guchhi Mushrooms, Red Rice, Rajma) — scroll-driven hero, product detail pages with provenance maps.</li>
-          <li><b>Production Backend:</b> Node.js/Express/TypeScript API with Prisma ORM, PostgreSQL, Redis sessions, JWT auth + rotating refresh tokens, and Razorpay payment verification (HMAC-SHA256).</li>
-          <li><b>Mountain Elegance Design:</b> Custom design system — Playfair Display editorial type, earthy palette, glassmorphism nav, and scroll-animated sections.</li>
-          <li><b>Full Commerce Flow:</b> Guest cart, checkout, COD + online payment, order management, Cloudinary images, Nodemailer emails, and Swagger API docs.</li>
-        </ul>
-        <div class="proj-links">
-          <a href="https://guchhi.in/" target="_blank" rel="noopener noreferrer">Live Site</a>
-        </div>
-      </div>
-
-      <div class="glass-card proj-card reveal">
-        <div class="proj-num">07</div>
-        <div class="proj-client-badge">AkshHQ · In Progress</div>
-        <h4 class="proj-title">Brahmnmitra — Premium Travel Platform</h4>
-        <div class="proj-tags">
-          <span class="proj-tag">Three.js</span><span class="proj-tag">GSAP</span><span class="proj-tag">PHP</span><span class="proj-tag">Node.js</span>
-        </div>
-        <ul class="proj-desc-list">
-          <li><b>Cinematic Frontend:</b> Three.js + GSAP ScrollTrigger cinematic airplane intro with flight-path keyframes, camera interpolation, and reduced-motion fallback.</li>
-          <li><b>Full Travel Platform:</b> Packages (domestic + international), hotels, destination pages, site-wide search — evolving from static agency site into a CRM + loyalty + AI booking platform.</li>
-          <li><b>AI Roadmap:</b> Planned AI Travel Assistant covering visa eligibility, weather planner, AI itinerary generator, and behavioural recommendations.</li>
-          <li><b>Security-First:</b> PHP enquiry backend with server-side validation, rate limiting, CSP headers, enquiry logging, and PHPMailer SMTP integration.</li>
-        </ul>
-        <div class="proj-links">
-          <span class="proj-tag" style="cursor:default; opacity:0.6;">🚧 In Development</span>
-        </div>
-      </div>
-
-      <div class="glass-card proj-card reveal">
-        <div class="proj-num">08</div>
-        <div class="proj-client-badge">AkshHQ · Client Project</div>
-        <h4 class="proj-title">Maurice Solar — Clean-Tech Energy Solutions</h4>
-        <div class="proj-tags">
-          <span class="proj-tag">HTML5/CSS3</span><span class="proj-tag">Vanilla JS</span><span class="proj-tag">Clean-Tech</span><span class="proj-tag">UI/UX</span>
-        </div>
-        <ul class="proj-desc-list">
-          <li><b>Multi-Page Clean-Tech Portal:</b> Corporate web presence for a Himachal-based solar engineering firm (2,000+ rooftop & 355+ on-grid installations; national vendor under PM Surya Ghar Muft Bijli Yojana).</li>
-          <li><b>Interactive Solar Calculator:</b> Custom savings engine estimating kW system capacity, annual & 25-yr financial savings, required roof area, and CO₂ offset with direct WhatsApp quote dispatch.</li>
-          <li><b>System Visualizer & Flow:</b> Interactive node visualizer demonstrating on-grid/off-grid energy routing, net metering, and battery storage workflows.</li>
-          <li><b>Engineering Portfolio:</b> Full multi-page experience covering EPC turnkey services, technical product catalogues, interactive project case studies, and responsive gallery lightbox.</li>
-        </ul>
-        <div class="proj-links">
-          <a href="https://aksh.is-a.dev/Maurice-solar/" target="_blank" rel="noopener noreferrer">Live Site</a>
-        </div>
-      </div>
-
-      <div class="glass-card proj-card reveal" id="himroots-card">
-        <div class="proj-num">09</div>
-        <div class="proj-client-badge">AkshHQ · Under Development</div>
-        <h4 class="proj-title">Himroots — High-Himalayan Sea Buckthorn Platform</h4>
-        <div class="proj-tags">
-          <span class="proj-tag">React 19</span><span class="proj-tag">TypeScript</span><span class="proj-tag">Vite</span><span class="proj-tag">Tailwind CSS</span><span class="proj-tag">Node.js</span><span class="proj-tag">Supabase</span><span class="proj-tag">Razorpay</span>
-        </div>
-        <ul class="proj-desc-list">
-          <li><b>Eco-Luxury E-Commerce:</b> High-performance e-commerce & botanical monograph platform for wild-foraged Himalayan Sea Buckthorn (<i>Hippophae rhamnoides</i>) formulations (Pulp Elixir & Omega Softgels).</li>
-          <li><b>Modern Frontend SPA:</b> Built with React 19, TypeScript, Vite 8, React Router v7, and Tailwind CSS v4 with decoupled Zustand cart state and browser localStorage persistence.</li>
-          <li><b>Secure Execution Layer:</b> Modular Node.js + Express backend with database price verification, Supabase PostgreSQL persistence, and HMAC-SHA256 Razorpay payment verification.</li>
-          <li><b>Botanical Archive:</b> Dedicated 7-chapter illustrated research monograph (<code>/about-sea-buckthorn</code>) with dynamic single-logo coordination between hero and sticky navigation.</li>
-        </ul>
-        <div class="proj-links">
-          <a href="https://him-roots.vercel.app/" target="_blank" rel="noopener noreferrer">Live Preview</a>
-          <a href="https://www.instagram.com/himroots.wellness/" target="_blank" rel="noopener noreferrer">@himroots.wellness</a>
-          <a href="akshhq.html#himroots">AkshHQ Case Study →</a>
-        </div>
-      </div>
+      </article>
     </div>
 
-    <div class="projects-cta reveal" style="text-align: center; margin-top: 3.5rem;">
-      <a href="akshhq.html" class="btn-primary">
-        <span>→</span>
-        Explore All AkshHQ Projects & Case Studies
-      </a>
+    <div style="margin-top: 30px; display: flex; justify-content: center;">
+      <a class="pill" href="akshhq.html">Check all projects &amp; more work at AkshHQ →</a>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="sec-title-container reveal">
-      <h2 class="sec-bg-text">CONNECT</h2>
-      <h2 class="sec-title">GET IN <span>TOUCH</span></h2>
+  <!-- Contact -->
+  <section class="wrap sec" id="contact" aria-labelledby="contact-title">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="contact-title">Get in Touch</h2>
+        <p>Open to frontend, full-stack web development, and data analytics opportunities — internships, collaborations, or freelance builds.</p>
+      </div>
     </div>
 
-    <div class="contact-grid">
-      <div class="contact-info reveal">
-        <h3 class="contact-heading">Get in <span>Touch</span></h3>
-        <p class="contact-lead">Open to frontend, web development, and data analytics opportunities. Reach out for collaborations, internships, or freelance work.</p>
-
-        <div class="contact-details">
-          <div class="contact-item">
-            <div class="contact-icon">📍</div>
-            <div class="contact-text">
-              <h4>Location</h4>
-              <span>Delhi — 110085, India</span>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><img src="media files/image.webp" width="22"></div>
-            <div class="contact-text">
-              <h4>Website</h4>
-              <a href="https://aksh.is-a.dev" target="_blank" rel="noopener noreferrer">aksh.is-a.dev</a>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><img src="media files/github.png" width="22"></div>
-            <div class="contact-text">
-              <h4>GitHub</h4>
-              <a href="https://github.com/akshhq" target="_blank" rel="noopener noreferrer">github.com/akshhq</a>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><img src="media files/linkedin.png" width="22"></div>
-            <div class="contact-text">
-              <h4>LinkedIn</h4>
-              <a href="https://www.linkedin.com/in/kumaraksh" target="_blank" rel="noopener noreferrer">linkedin.com/in/kumaraksh</a>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><img src="media files/mail.png" width="22"></div>
-            <div class="contact-text">
-              <h4>Email</h4>
-              <a href="mailto:akshkworks@gmail.com">akshkworks@gmail.com</a>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon">📞</div>
-            <div class="contact-text">
-              <h4>Phone</h4>
-              <a href="tel:+919811252080">+91 98112 52080</a>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><img src="media files/AkshHQ.png" alt="AkshHQ" style="width: 24px; height: auto; object-fit: contain;"></div>
-            <div class="contact-text">
-              <h4>Digital Studio</h4>
-              <a href="akshhq.html">AkshHQ Studio & All Projects →</a>
-            </div>
-          </div>
+    <div class="duo reveal">
+      <article class="mini">
+        <h3>Direct Contact</h3>
+        <p>Based in Greater Delhi Area, India. Fastest reply by email or phone for roles and project inquiries.</p>
+        <div class="channel-list" style="margin-top: 4px;">
+          <a class="channel-item" href="mailto:kumaraksh1107@gmail.com">
+            <span class="channel-label">Personal</span>
+            <span class="channel-val">kumaraksh1107@gmail.com</span>
+          </a>
+          <a class="channel-item" href="mailto:akshkworks@gmail.com">
+            <span class="channel-label">Studio</span>
+            <span class="channel-val">akshkworks@gmail.com</span>
+          </a>
+          <a class="channel-item" href="tel:+919811252080">
+            <span class="channel-label">Phone</span>
+            <span class="channel-val">+91 98112 52080</span>
+          </a>
         </div>
-
-        <div class="contact-ctas">
-          <a href="mailto:akshkworks@gmail.com" class="btn-primary">Email Me</a>
-          <a href="tel:+919811252080" class="btn-secondary">Call</a>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px;">
+          <a class="pill sm" href="mailto:kumaraksh1107@gmail.com">Email Me</a>
+          <a class="pill sm ghost" href="tel:+919811252080">Call</a>
         </div>
-      </div>
+      </article>
+
+      <article class="mini">
+        <h3>Profiles &amp; Studio</h3>
+        <p>Browse code on GitHub, connect on LinkedIn, preview my PDF resume, or start a client project on AkshHQ.</p>
+        <div class="channel-list" style="margin-top: 4px;">
+          <a class="channel-item" href="https://github.com/akshhq" target="_blank" rel="noopener noreferrer">
+            <span class="channel-label">GitHub</span>
+            <span class="channel-val">github.com/akshhq ↗</span>
+          </a>
+          <a class="channel-item" href="https://www.linkedin.com/in/kumaraksh" target="_blank" rel="noopener noreferrer">
+            <span class="channel-label">LinkedIn</span>
+            <span class="channel-val">linkedin.com/in/kumaraksh ↗</span>
+          </a>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px;">
+          <a class="pill sm cobalt" href="akshhq.html">AkshHQ Studio →</a>
+          <a class="pill sm ghost" href="aksh_resume.pdf" target="_blank" rel="noopener noreferrer" data-resume-trigger>View Resume</a>
+        </div>
+      </article>
     </div>
   </section>
+</main>
 
-  <footer>
-    <p>© 2026 Aksh Kumar · Shipped under <a href="akshhq.html" style="color:var(--accent); text-decoration:none; font-weight:700;">AkshHQ Studio</a>. All rights reserved.</p>
-  </footer>
+<footer class="wrap site-footer">
+  <span>© 2026 Aksh Kumar · <a href="https://aksh.is-a.dev" target="_blank" rel="noopener noreferrer">aksh.is-a.dev</a></span>
+  <span>Independent practice shipped under <a href="akshhq.html">AkshHQ Studio</a></span>
+</footer>
 
-</div>
-
-<!-- Resume Preview Modal -->
-<div id="resume-modal" class="modal">
-  <div class="modal-content glass-card">
-    <div class="modal-header">
-      <h3>Resume Preview</h3>
-      <div class="modal-actions">
-        <a href="aksh_resume.pdf" download class="btn-download" title="Download PDF">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          Download
-        </a>
-        <button class="close-btn" aria-label="Close modal">&times;</button>
-      </div>
-    </div>
-    <div class="modal-body">
-      <iframe src="aksh_resume.pdf#toolbar=0" width="100%" height="100%" frameborder="0"></iframe>
+<!-- Native Resume Preview Dialog -->
+<dialog id="resume-modal" aria-labelledby="resume-modal-title">
+  <div class="dialog-head">
+    <h3 id="resume-modal-title">Resume Preview</h3>
+    <div class="dialog-actions">
+      <a href="aksh_resume.pdf" download class="pill sm cobalt">Download PDF</a>
+      <button class="dialog-close" type="button" id="resume-close" aria-label="Close resume preview">×</button>
     </div>
   </div>
-</div>
+  <div class="dialog-body">
+    <iframe src="aksh_resume.pdf#toolbar=0" title="Aksh Kumar Resume PDF"></iframe>
+  </div>
+</dialog>
 
 <script src="script.js" defer></script>
 </body>
