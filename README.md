@@ -13,7 +13,7 @@
 
 ---
 
-> *"Building production-grade web experiences — from B2B catalogues and ecommerce platforms to travel systems and desktop analytics tools."*
+> *"Building production-grade web experiences — from B2B catalogues and ecommerce platforms to desktop analytics tools."*
 
 </div>
 
@@ -124,22 +124,6 @@ End-to-end ecommerce platform for **wild-harvested Himalayan produce** (Guchhi M
 - Guest cart with UUID persistence, automatic cart merge on login
 - Cloudinary image uploads · Nodemailer SMTP · Swagger / OpenAPI 3 docs at `/api-docs`
 - Dockerized with GitHub Actions CI
-
----
-
-### ✈️ Brahmnmitra — Premium Travel Platform *(In Progress)*
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
-
-A **premium travel agency site evolving into a full travel management platform** — CRM, loyalty, and AI-powered travel assistant.
-
-- 🎬 Cinematic airplane intro — Three.js + GSAP ScrollTrigger with flight-path keyframes, smooth interpolation, camera banking, and reduced-motion fallback
-- 📦 Packages (domestic + international), hotels, rich destination pages, site-wide search
-- 🤖 **AI Roadmap:** Visa eligibility checker, weather planner, AI itinerary generator, behaviour-based destination recommendations
-- 🔒 PHP enquiry backend with server-side validation, rate limiting, CSP headers, enquiry log rotation, and PHPMailer SMTP
-- 🏆 Planned loyalty system: Explorer → Voyager → Elite membership tiers with referral bonuses and travel credits
 
 ---
 

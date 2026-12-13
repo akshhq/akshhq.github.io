@@ -138,12 +138,12 @@ if (filterChips.length && projectCards.length) {
 
 // 5. Interactive Skill-to-Project Highlighting (index.html)
 const skillToProjectMap = {
-  'Full-Stack Development': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Guchhi — Wild-Foraged Himalayan Ecommerce', 'Maurice Appliances — Official Website', 'Brahmnmitra — Premium Travel Platform', 'ResQNet'],
+  'Full-Stack Development': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Guchhi — Wild-Foraged Himalayan Ecommerce', 'Maurice Appliances — Official Website', 'ResQNet'],
   'HTML5': ['Boat Link Medical Equipment Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
   'CSS3': ['Boat Link Medical Equipment Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
   'JavaScript': ['Boat Link Medical Equipment Website', 'College Fest Website', 'Guchhi — Wild-Foraged Himalayan Ecommerce', 'Maurice Solar — Clean-Tech Energy Solutions'],
   'React': ['Himroots — High-Himalayan Sea Buckthorn Platform'],
-  'Node.js': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Guchhi — Wild-Foraged Himalayan Ecommerce', 'Brahmnmitra — Premium Travel Platform'],
+  'Node.js': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Guchhi — Wild-Foraged Himalayan Ecommerce'],
   'REST APIs': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Guchhi — Wild-Foraged Himalayan Ecommerce', 'ResQNet'],
   'Python': ['ActivityProfiler-Desktop', 'ResQNet'],
   'SQL': ['Guchhi — Wild-Foraged Himalayan Ecommerce', 'ActivityProfiler-Desktop'],
