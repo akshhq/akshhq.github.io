@@ -1,4 +1,4 @@
-// Studio interactions extend the navigation, filters and brief builder in script.js.
+// Studio interactions extend the navigation, filters and brief builder in shared.js.
 ;(() => {
   const header = document.querySelector('#site-header')
   const toggle = header.querySelector('#nav-toggle')
