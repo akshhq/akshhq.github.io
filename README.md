@@ -23,11 +23,17 @@
 
 This is the source code for my personal portfolio website, live at **[aksh.is-a.dev](https://aksh.is-a.dev)**.
 
-Built with **pure HTML, CSS, and JavaScript** — no frameworks, no build steps. Features:
-- 🎨 Dark glassmorphism design with CSS transitions and scroll-reveal animations
-- ⚡ Floating icon navigation with smooth-scroll
-- 📱 Fully mobile-responsive layout
-- 🔭 Projects, experience, education, and contact sections
+The homepage presents my developer portfolio with an interactive portrait built using React, TypeScript, Tailwind CSS, Framer Motion and WebGL. The [original homepage](developer.html) and [AkshHQ Studio](akshhq.html) remain available as standalone pages.
+
+### Working on the homepage
+
+Use Node 22.12+ and run `npm ci`, then `npm run dev`. Edit the components in `src/`. Run `npm run build` to type-check and regenerate `assets/portfolio.js` and `assets/portfolio.css`. Commit both generated files alongside the source so GitHub Pages can serve the root directly. Use `npm run preview` to check the production version locally.
+
+Edit the biography, skills, experience, education, projects and contact details in [src/profile.ts](src/profile.ts). The scrolling gallery and project cards use screenshots in [artwork/work](artwork/work/). The ResQNet card illustrates the project's GPS alert thresholds. The [portrait artwork notes](data/portrait.md) document the interactive portrait frames.
+
+### Working on AkshHQ Studio
+
+Edit the services and case studies in [akshhq.html](akshhq.html). Keep the project IDs stable because the homepage links directly to them. The studio shares the portfolio stylesheet and screenshots. [studio.css](studio.css) styles the showcase and brief form, and [studio.js](studio.js) adds swiping, keyboard navigation and screenshot previews. Run `npm run build` after changing Tailwind classes in the HTML.
 
 ---
 

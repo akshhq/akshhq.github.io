@@ -1,0 +1,381 @@
+export const about = [
+  "I'm currently pursuing a B.Sc. in Computer Science at Keshav Mahavidyalaya, University of Delhi (expected graduation 2028), while serving as President at BLITZ, The Computer Science Society, and Student Leader at Hackers Cult.",
+  'Previously, I served for two years across student and social-impact organizations — as Joint Secretary at Project Sukh, Sub-Head of Social Media at Voice of Youth Delhi, and Treasurer at NSS, strengthening my skills in team coordination, communications, and financial accountability.',
+  'Beyond academics and leadership, I founded and run AkshHQ, building modern, user-focused websites, B2B catalogues, D2C storefronts, and full-stack software systems.',
+]
+
+export const skills = [
+  {
+    title: 'Languages & Web',
+    tags: ['HTML5', 'CSS3', 'JavaScript', 'Python', 'C++', 'SQL'],
+  },
+  {
+    title: 'APIs & Full-Stack',
+    tags: ['Full-Stack Development', 'React', 'Node.js', 'REST APIs'],
+  },
+  {
+    title: 'Data & Tooling',
+    tags: ['NumPy', 'Pandas', 'Matplotlib', 'MySQL', 'Git', 'GitHub', 'Jupyter'],
+  },
+  {
+    title: 'Design & UX',
+    tags: ['Responsive UI', 'Mobile-First', 'SEO Basics', 'Product UI', 'Logo Design'],
+  },
+  {
+    title: 'Core CS Foundations',
+    tags: ['DSA', 'OOP', 'DBMS', 'Dynamic Programming'],
+  },
+]
+
+export const snapshot = [
+  {
+    label: 'Role',
+    value: 'Full-Stack & Web Developer',
+    href: '',
+  },
+  {
+    label: 'Studio',
+    value: 'Founder @ AkshHQ',
+    href: 'akshhq.html',
+  },
+  {
+    label: 'Degree',
+    value: 'B.Sc. CS · KMV, DU (7.23 CGPA)',
+    href: '#experience',
+  },
+  {
+    label: 'Campus Roles',
+    value: 'President, BLITZ · Hackers Cult · GFG',
+    href: '#experience',
+  },
+  {
+    label: 'Location',
+    value: 'Greater Delhi Area, India',
+    href: '',
+  },
+]
+
+export const experience = [
+  {
+    role: 'Founder & Web Developer',
+    dates: 'Apr 2026 — Present',
+    org: 'AkshHQ · Delhi, India',
+    href: 'akshhq.html',
+    summary: 'I build and launch client platforms through AkshHQ.',
+    label: 'Roles & responsibilities',
+    details: [
+      'Founder (Apr 2026 — Present, Delhi) & Web Developer (Apr 2026 — Present, India) at AkshHQ.',
+      'Owning system architecture, UI/UX design, database schemas, Razorpay payment verification, automated fulfillment workflows, and deployment handover.',
+    ],
+  },
+  {
+    role: 'President',
+    dates: 'Aug 2026 — Present',
+    org: 'BLITZ, The Computer Science Society · KMV, DU',
+    href: 'https://akshhq.github.io/tryst/',
+    summary:
+      'Leading the CS society across technical, PR, and event wings (1 yr 3 mos total tenure), including the annual fest portal.',
+    label: 'Society progression',
+    details: [
+      'President (Aug 2026 — Present) — Leading society initiatives, hackathons, and student-facing web portals.',
+      'Head of Public Relations (Jan 2026 — Aug 2026) — Directed outreach, branding, and inter-college communications.',
+      'Senior Executive (Sep 2025 — Aug 2026) — Supported technical events, workshops, and fest execution.',
+    ],
+  },
+  {
+    role: 'Student Leader',
+    dates: 'Jul 2026 — Present',
+    org: 'Hackers Cult · KMV, University of Delhi',
+    href: '',
+    summary:
+      'Representing Hackers Cult at Keshav Mahavidyalaya and building a thriving student tech community.',
+    label: 'Community responsibilities',
+    details: [
+      'Primary point of contact between Hackers Cult and students at KMV, DU.',
+      'Promoting hackathons, workshops, technical events, and awareness campaigns while gathering student feedback.',
+    ],
+  },
+  {
+    role: 'Campus Representative (Campus Mantri)',
+    dates: 'Jun 2026 — Present',
+    org: 'GeeksforGeeks · KMV, University of Delhi',
+    href: 'https://www.geeksforgeeks.org/',
+    summary:
+      'Official Campus Representative promoting coding, placements, and GATE preparation resources for 1,000+ students.',
+    label: 'Campus initiatives',
+    details: [
+      'Organizing technical events, workshops, and campus engagement activities at Keshav Mahavidyalaya.',
+      'Promoting educational initiatives and connecting students with GeeksforGeeks learning opportunities.',
+    ],
+  },
+  {
+    role: 'Student Representative · Election Grievance Committee',
+    dates: 'Sep 2026 — Oct 2026',
+    org: 'Keshav Mahavidyalaya — University of Delhi',
+    href: '',
+    summary: 'Served as student representative on the college Election Grievance Committee.',
+    label: '',
+    details: [],
+  },
+  {
+    role: 'Senior Manager',
+    dates: 'Jul 2026 — Oct 2026',
+    org: 'Panchami Group Pvt. Ltd · Delhi, India',
+    href: '',
+    summary: 'Managed operations and cross-functional coordination across a 4-month tenure.',
+    label: '',
+    details: [],
+  },
+  {
+    role: 'Frontend Developer Intern',
+    dates: 'Jul 2026',
+    org: 'InternSpark',
+    href: '',
+    summary:
+      'Built responsive and interactive web applications through milestone-based tasks and mentor-led training.',
+    label: 'Internship scope',
+    details: [
+      'Completed real-world frontend assignments and hands-on technical training.',
+      'Strengthened frontend engineering, problem-solving, and UI implementation best practices.',
+    ],
+  },
+  {
+    role: 'Full Stack Development Intern',
+    dates: 'Jun 2026 — Jul 2026',
+    org: 'Decode Labs',
+    href: 'https://decodelabs.tech',
+    summary:
+      'Developed web applications using modern frontend and backend technologies in mentor-led sprints.',
+    label: 'Key outcomes',
+    details: [
+      'Delivered assigned milestones on full-stack architecture and REST API design across a 2-month tenure.',
+      'Awarded Certificate of Completion and Letter of Recommendation.',
+    ],
+  },
+  {
+    role: 'Treasurer & Video Editor',
+    dates: 'Nov 2024 — Jul 2026',
+    org: 'National Service Scheme (NSS) · KMV, Delhi',
+    href: '',
+    summary: '1 yr 9 mos across financial stewardship and media production for community service drives.',
+    label: 'Role progression',
+    details: [
+      'Treasurer (Jul 2025 — Jul 2026) — Managed chapter funds, financial records, and event budgeting.',
+      'Member | Video Editor (Nov 2024 — Jul 2025) — Produced event coverage and awareness media.',
+    ],
+  },
+  {
+    role: 'Joint Secretary & HoD Video Editing',
+    dates: 'Dec 2024 — Jun 2026',
+    org: 'Project Sukh — NPO (Feed the Unfed)',
+    href: '',
+    summary: '1 yr 7 mos co-leading operations, volunteer logistics, and last-mile food distribution drives.',
+    label: 'Role progression',
+    details: [
+      'Joint Secretary (Jul 2025 — Jun 2026) — Co-led NPO operations and field volunteer coordination.',
+      'Head of Department, Video Editing (Dec 2024 — Jul 2025) — Led video storytelling for food drives.',
+    ],
+  },
+  {
+    role: 'Sub-Head, Social Media & Volunteer',
+    dates: 'Jan 2025 — Jun 2026',
+    org: 'Voice of Youth Delhi — NGO',
+    href: '',
+    summary: '1 yr 6 mos driving digital outreach, educational centre sessions, and community kit drives.',
+    label: 'Role progression',
+    details: [
+      'Sub-Head, Social Media (Jul 2025 — Jun 2026) — Managed content initiatives and awareness campaigns.',
+      'Volunteer (Jan 2025 — Jun 2026) — Led student sessions on mental health, self-care, and community drives.',
+    ],
+  },
+  {
+    role: 'Freelance Editor',
+    dates: 'Feb 2025 — Sep 2025',
+    org: 'Freelance Video Editing',
+    href: 'Editing/index.html',
+    summary: '8 months delivering video editing and post-production projects for independent clients.',
+    label: '',
+    details: [],
+  },
+]
+
+export const education = [
+  {
+    role: 'B.Sc. Computer Science',
+    dates: 'Aug 2024 — 2028',
+    org: 'Keshav Mahavidyalaya — University of Delhi',
+    href: '',
+    summary:
+      'My CGPA through the fourth semester is 7.23 / 10. I focus on software engineering, algorithms, and data analytics.',
+    label: '',
+    details: [],
+  },
+  {
+    role: 'Class XII – CBSE Board (Non-Med)',
+    dates: '2023 — 2024',
+    org: 'Sachdeva Public School, Sector-13 Rohini',
+    href: '',
+    summary: 'Completed senior secondary education with Physics, Chemistry, and Mathematics.',
+    label: '',
+    details: [],
+  },
+]
+
+export const projects = [
+  {
+    id: 'himroots',
+    name: 'Himroots',
+    title: 'Himroots — High-Himalayan Sea Buckthorn Platform',
+    status: 'Preview · Flagship',
+    label: 'AkshHQ · Under Development',
+    url: 'https://him-roots.vercel.app/',
+    action: 'Live Preview',
+    metric: 'React 19 + Supabase · D2C commerce + 7-chapter botanical monograph',
+    summary:
+      'Eco-luxury D2C platform & botanical archive for wild-foraged Hippophae rhamnoides formulations from Ladakh and Spiti.',
+    highlights: [
+      'Modern SPA — React 19, TypeScript, Vite 8, React Router v7, Tailwind CSS v4, and persistent Zustand cart.',
+      'Secure Backend — Node.js + Express with DB price verification, Supabase PostgreSQL, and HMAC-SHA256 Razorpay verification.',
+      'Botanical Monograph — 7-chapter illustrated archive (/about-sea-buckthorn) with single-logo hero-to-nav transition.',
+    ],
+    stack: ['React 19', 'TypeScript', 'Tailwind v4', 'Node.js', 'Supabase', 'Razorpay'],
+    skills: [
+      'Full-Stack Development',
+      'React',
+      'Node.js',
+      'REST APIs',
+      'Responsive UI',
+      'Mobile-First',
+      'SEO Basics',
+      'Product UI',
+    ],
+  },
+  {
+    id: 'guchhi',
+    name: 'Guchhi',
+    title: 'Guchhi — Wild-Foraged Himalayan Ecommerce',
+    status: 'Live · E-Commerce',
+    label: 'AkshHQ · Freelance',
+    url: 'https://guchhi.in/',
+    action: 'Live Site',
+    metric: 'Full D2C stack · PostgreSQL · Prisma · Redis · Razorpay',
+    summary:
+      'Artisanal D2C storefront for wild-harvested Himalayan produce with provenance maps and verified Razorpay checkout.',
+    highlights: [
+      'Production Backend — Node.js/Express/TypeScript API with Prisma ORM, PostgreSQL, Redis sessions, and rotating JWT refresh tokens.',
+      'Payments & Commerce — HMAC-SHA256 Razorpay verification, guest cart reconciliation, COD, Cloudinary media, and Swagger docs.',
+    ],
+    stack: ['Node.js', 'PostgreSQL', 'Vanilla JS', 'Razorpay', 'Redis'],
+    skills: [
+      'Full-Stack Development',
+      'JavaScript',
+      'Node.js',
+      'REST APIs',
+      'SQL',
+      'MySQL',
+      'Responsive UI',
+      'Mobile-First',
+      'Product UI',
+    ],
+  },
+  {
+    id: 'boatlink',
+    name: 'Boat Link',
+    title: 'Boat Link Medical Equipment Website',
+    status: 'Live · UAE B2B',
+    label: 'AkshHQ · Freelance',
+    url: 'https://boatlinkmed.com/',
+    action: 'Live Site',
+    metric: '120+ SKUs across 15 medical divisions · built in 5 days',
+    summary: 'Zero-reload B2B catalogue built from scratch for a UAE medical equipment trading firm.',
+    highlights: [
+      'Client-Side Filters — Instant division filtering and text search in JS without page reloads.',
+      'Interactive RFQ Modals — Spec lightboxes with direct WhatsApp enquiry dispatch.',
+      'Full Handover — Brand logo design, on-page SEO, domain DNS, and hosting deployment.',
+    ],
+    stack: ['HTML5', 'CSS3', 'JavaScript', 'WhatsApp RFQ'],
+    skills: [
+      'HTML5',
+      'CSS3',
+      'JavaScript',
+      'Responsive UI',
+      'Mobile-First',
+      'SEO Basics',
+      'Product UI',
+      'Logo Design',
+    ],
+  },
+  {
+    id: 'resqnet',
+    name: 'ResQNet',
+    title: 'ResQNet',
+    status: 'Open Source · Real-Time',
+    label: 'Real-Time System',
+    url: 'https://github.com/akshhq/resqnet',
+    action: 'View Source',
+    metric: '30s / 90s risk tiers · WebSocket GPS + Leaflet.js',
+    summary:
+      'Emergency responder platform pairing a FastAPI WebSocket backend with live geospatial telemetry.',
+    highlights: [
+      'Real-Time Stream — High-frequency GPS updates over persistent WebSockets.',
+      'Escalation Engine — 3-tier risk classification with automated 30s and 90s alert thresholds.',
+    ],
+    stack: ['FastAPI', 'WebSockets', 'Leaflet.js', 'REST APIs'],
+    skills: ['Full-Stack Development', 'REST APIs', 'Python', 'Git', 'GitHub'],
+  },
+]
+
+export const studio = [
+  {
+    id: 'himroots',
+    title: 'Himroots Wellness',
+    summary: 'React 19 · TypeScript · Supabase · Razorpay',
+    status: 'Preview',
+  },
+  {
+    id: 'guchhi',
+    title: 'Guchhi Himalayan Produce',
+    summary: 'Node.js · PostgreSQL · Prisma · Redis',
+    status: 'Live',
+  },
+  {
+    id: 'maurice',
+    title: 'Maurice Appliances',
+    summary: 'Appliance catalogue · Product finder',
+    status: 'Live',
+  },
+  {
+    id: 'boatlink',
+    title: 'Boat Link Medical (UAE)',
+    summary: '120+ SKUs · Zero-reload JS Filters',
+    status: 'Live',
+  },
+]
+
+export const channels = [
+  {
+    label: 'Personal',
+    value: 'kumaraksh1107@gmail.com',
+    href: 'mailto:kumaraksh1107@gmail.com',
+  },
+  {
+    label: 'Studio',
+    value: 'akshkworks@gmail.com',
+    href: 'mailto:akshkworks@gmail.com',
+  },
+  {
+    label: 'Phone',
+    value: '+91 98112 52080',
+    href: 'tel:+919811252080',
+  },
+  {
+    label: 'GitHub',
+    value: 'github.com/akshhq',
+    href: 'https://github.com/akshhq',
+  },
+  {
+    label: 'LinkedIn',
+    value: 'linkedin.com/in/kumaraksh',
+    href: 'https://www.linkedin.com/in/kumaraksh',
+  },
+]
