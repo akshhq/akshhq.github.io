@@ -1,5 +1,7 @@
 # Himroots Wellness — High-Himalayan Sea Buckthorn Platform
 
+**Current website preview:** https://aksh.is-a.dev/HimRoots/ (catalogue showcase; no live transactions).
+
 A luxury, responsive, high-performance e-commerce and botanical archive web platform built for **Himroots Wellness**, celebrating the sacred vitality of wild-foraged Himalayan Sea Buckthorn (*Hippophae rhamnoides*).
 
 ---

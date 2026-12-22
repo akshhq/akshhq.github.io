@@ -100,11 +100,11 @@ export function Stack({ skill, select, resume }: StackProps) {
 }
 
 const clients = [
-  ['Himroots Wellness', projects[0].url],
+  ['Himroots Wellness', projects.find((project) => project.id === 'himroots')!.url],
   ['Maurice Appliances', 'https://mauriceappliances.in/'],
-  ['Guchhi', projects[1].url],
-  ['Boat Link', projects[2].url],
-  ['Maurice Solar', 'https://aksh.is-a.dev/Maurice-solar/'],
+  ['Boat Link', projects.find((project) => project.id === 'boatlink')!.url],
+  ['LovyBee', 'https://aksh.is-a.dev/Lovybee/'],
+  ['Maurice Solar', 'https://mauricesolar.com/'],
 ]
 
 function RecordRow({ entry }: { entry: (typeof experience)[number] }) {

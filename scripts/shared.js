@@ -138,22 +138,22 @@ if (filterChips.length && projectCards.length) {
 
 // 5. Interactive Skill-to-Project Highlighting (index.html)
 const skillToProjectMap = {
-  'Full-Stack Development': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Guchhi — Wild-Foraged Himalayan Ecommerce', 'Maurice Appliances — Official Website', 'ResQNet'],
+  'Full-Stack Development': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Maurice Appliances — Official Website', 'ResQNet'],
   'HTML5': ['Boat Link Medical Equipment Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
   'CSS3': ['Boat Link Medical Equipment Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
-  'JavaScript': ['Boat Link Medical Equipment Website', 'College Fest Website', 'Guchhi — Wild-Foraged Himalayan Ecommerce', 'Maurice Solar — Clean-Tech Energy Solutions'],
+  'JavaScript': ['Boat Link Medical Equipment Website', 'College Fest Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
   'React': ['Himroots — High-Himalayan Sea Buckthorn Platform'],
-  'Node.js': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Guchhi — Wild-Foraged Himalayan Ecommerce'],
-  'REST APIs': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Guchhi — Wild-Foraged Himalayan Ecommerce', 'ResQNet'],
+  'Node.js': ['Himroots — High-Himalayan Sea Buckthorn Platform'],
+  'REST APIs': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'ResQNet'],
   'Python': ['ActivityProfiler-Desktop', 'ResQNet'],
-  'SQL': ['Guchhi — Wild-Foraged Himalayan Ecommerce', 'ActivityProfiler-Desktop'],
-  'MySQL': ['Guchhi — Wild-Foraged Himalayan Ecommerce'],
+  'SQL': ['ActivityProfiler-Desktop'],
+  'MySQL': [],
   'Git': ['ActivityProfiler-Desktop', 'ResQNet', 'College Fest Website'],
   'GitHub': ['ActivityProfiler-Desktop', 'ResQNet', 'College Fest Website'],
-  'Responsive UI': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Boat Link Medical Equipment Website', 'College Fest Website', 'Maurice Appliances — Official Website', 'Guchhi — Wild-Foraged Himalayan Ecommerce', 'Maurice Solar — Clean-Tech Energy Solutions'],
-  'Mobile-First': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Boat Link Medical Equipment Website', 'Maurice Appliances — Official Website', 'Guchhi — Wild-Foraged Himalayan Ecommerce'],
+  'Responsive UI': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Boat Link Medical Equipment Website', 'College Fest Website', 'Maurice Appliances — Official Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
+  'Mobile-First': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Boat Link Medical Equipment Website', 'Maurice Appliances — Official Website'],
   'SEO Basics': ['Boat Link Medical Equipment Website', 'Maurice Appliances — Official Website', 'Himroots — High-Himalayan Sea Buckthorn Platform'],
-  'Product UI': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Maurice Appliances — Official Website', 'Guchhi — Wild-Foraged Himalayan Ecommerce', 'Boat Link Medical Equipment Website'],
+  'Product UI': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Maurice Appliances — Official Website', 'Boat Link Medical Equipment Website'],
   'Logo Design': ['Boat Link Medical Equipment Website']
 };
 

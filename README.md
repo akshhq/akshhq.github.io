@@ -72,7 +72,7 @@ Edit the services and case studies in [akshhq.html](akshhq.html). Keep the proje
 > Projects under **AkshHQ** — my independent freelance practice · See complete project showcase at **[aksh.is-a.dev/akshhq](https://aksh.is-a.dev/akshhq.html)**
 
 ### 🌿 Himroots Wellness — High-Himalayan Sea Buckthorn Platform *(Under Development)*
-[![Preview](https://img.shields.io/badge/Live_Preview-him--roots.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://him-roots.vercel.app/)
+[![Preview](https://img.shields.io/badge/Live_Preview-aksh.is--a.dev%2FHimRoots-000000?style=flat-square&logo=github&logoColor=white)](https://aksh.is-a.dev/HimRoots/)
 [![Instagram](https://img.shields.io/badge/Instagram-@himroots.wellness-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/himroots.wellness/)
 ![Status](https://img.shields.io/badge/Status-Under_Development-orange?style=flat-square)
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -121,32 +121,8 @@ Full marketing + B2C product catalogue site for a **BIS/ISO-certified Indian hom
 
 ---
 
-### 🍄 Guchhi — Wild-Foraged Himalayan Ecommerce
-[![Live](https://img.shields.io/badge/Live-guchhi.in-FFB400?style=flat-square&logo=shopify&logoColor=black)](https://guchhi.in/)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=3395FF)
-
-End-to-end ecommerce platform for **wild-harvested Himalayan produce** (Guchhi Mushrooms, Himalayan Red Rice, Premium Rajma).
-
-**Frontend:**
-- Scroll-driven animated hero with Mountain Elegance design system (Playfair Display, earthy palette, glassmorphism)
-- Product detail pages with provenance maps, nutritional data, and cooking guides
-
-**Backend (Node.js/Express/TypeScript):**
-- PostgreSQL 16 via Prisma ORM · Redis for checkout session caching + rate limiting
-- JWT access tokens + rotating opaque refresh tokens (httpOnly cookies)
-- Razorpay Orders API + HMAC-SHA256 server-side signature verification
-- Guest cart with UUID persistence, automatic cart merge on login
-- Cloudinary image uploads · Nodemailer SMTP · Swagger / OpenAPI 3 docs at `/api-docs`
-- Dockerized with GitHub Actions CI
-
----
-
 ### ☀️ Maurice Solar — Clean-Tech Energy Solutions
-[![Live](https://img.shields.io/badge/Live-aksh.is--a.dev%2FMaurice--solar-FFB400?style=flat-square&logo=google-chrome&logoColor=black)](https://aksh.is-a.dev/Maurice-solar/)
+[![Live](https://img.shields.io/badge/Live-mauricesolar.com-FFB400?style=flat-square&logo=google-chrome&logoColor=black)](https://mauricesolar.com/)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -157,6 +133,14 @@ Multi-page corporate & clean-tech engineering web portal for a Himachal Pradesh-
 - 🔄 **Interactive System Visualizer:** Dynamic node-flow visualization demonstrating on-grid vs. off-grid solar energy distribution and net metering
 - 📐 **Full EPC & Product Suite:** Dedicated sections for turnkey EPC workflows, technical specifications for panels/inverters/water heaters/streetlights, and project case studies (Bhuttico 22 kWh, Himcapes Law College 55 kWh, 5 MW Solar Park)
 - 📱 **Clean-Tech UX:** Tabbed product filtering, responsive image lightbox, animated viewport metrics, and accessibility-first reduced-motion support
+
+---
+
+### LovyBee - 3D Creations & Beauty / Lifestyle *(Catalogue Preview)*
+
+[Website Preview](https://aksh.is-a.dev/Lovybee/) · [Source Code](https://github.com/akshhq/Lovybee) · [Project Reference](data/lovybee_README.md)
+
+Custom responsive Next.js storefront with two themed collections, interactive product discovery, image galleries and a browser-local wishlist. Shopify, Razorpay and shipping integration are in development.
 
 ---
 
@@ -186,7 +170,7 @@ Privacy-first Windows desktop app tracking application & browser usage locally �
 
 ### 🎉 College Fest Website — Blitz × KMV
 [![Source](https://img.shields.io/badge/GitHub-tryst-181717?style=flat-square&logo=github)](https://github.com/akshhq/tryst)
-[![Demo](https://img.shields.io/badge/Live_Demo-akshhq.github.io%2Ftryst-FFB400?style=flat-square)](https://akshhq.github.io/tryst/)
+[![Live](https://img.shields.io/badge/Live-trystkmv.com-FFB400?style=flat-square)](https://trystkmv.com/)
 
 Official annual fest hub for Keshav Mahavidyalaya — designed and shipped solo in under 3 weeks.
 - Live registration portals, scheduling updates, and official event branding

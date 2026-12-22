@@ -4,8 +4,8 @@ import { ArrowUpRight } from 'lucide-react'
 import { studio } from './profile'
 import { FadeIn } from './Motion'
 
-const names = ['himroots', 'guchhi', 'tryst', 'maurice', 'mauricesolar', 'boatlink']
-const details = ['boatlink', 'himroots', 'guchhi', 'mauricesolar', 'tryst', 'maurice']
+const names = ['himroots', 'lovybee', 'tryst', 'maurice', 'mauricesolar', 'boatlink']
+const details = ['boatlink', 'himroots', 'lovybee', 'mauricesolar', 'tryst', 'maurice']
 
 export function MarqueeSection() {
   const ref = useRef<HTMLDivElement>(null)

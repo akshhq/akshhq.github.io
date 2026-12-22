@@ -72,7 +72,7 @@ export const experience = [
     role: 'President',
     dates: 'Aug 2026 — Present',
     org: 'BLITZ, The Computer Science Society · KMV, DU',
-    href: 'https://akshhq.github.io/tryst/',
+    href: 'https://trystkmv.com/',
     summary:
       'Leading the CS society across technical, PR, and event wings (1 yr 3 mos total tenure), including the annual fest portal.',
     label: 'Society progression',
@@ -228,7 +228,7 @@ export const projects = [
     title: 'Himroots — High-Himalayan Sea Buckthorn Platform',
     status: 'Preview · Flagship',
     label: 'AkshHQ · Under Development',
-    url: 'https://him-roots.vercel.app/',
+    url: 'https://aksh.is-a.dev/HimRoots/',
     action: 'Live Preview',
     metric: 'React 19 + Supabase · D2C commerce + 7-chapter botanical monograph',
     summary:
@@ -247,34 +247,6 @@ export const projects = [
       'Responsive UI',
       'Mobile-First',
       'SEO Basics',
-      'Product UI',
-    ],
-  },
-  {
-    id: 'guchhi',
-    name: 'Guchhi',
-    title: 'Guchhi — Wild-Foraged Himalayan Ecommerce',
-    status: 'Live · E-Commerce',
-    label: 'AkshHQ · Freelance',
-    url: 'https://guchhi.in/',
-    action: 'Live Site',
-    metric: 'Full D2C stack · PostgreSQL · Prisma · Redis · Razorpay',
-    summary:
-      'Artisanal D2C storefront for wild-harvested Himalayan produce with provenance maps and verified Razorpay checkout.',
-    highlights: [
-      'Production Backend — Node.js/Express/TypeScript API with Prisma ORM, PostgreSQL, Redis sessions, and rotating JWT refresh tokens.',
-      'Payments & Commerce — HMAC-SHA256 Razorpay verification, guest cart reconciliation, COD, Cloudinary media, and Swagger docs.',
-    ],
-    stack: ['Node.js', 'PostgreSQL', 'Vanilla JS', 'Razorpay', 'Redis'],
-    skills: [
-      'Full-Stack Development',
-      'JavaScript',
-      'Node.js',
-      'REST APIs',
-      'SQL',
-      'MySQL',
-      'Responsive UI',
-      'Mobile-First',
       'Product UI',
     ],
   },
@@ -306,6 +278,24 @@ export const projects = [
     ],
   },
   {
+    id: 'activityprofiler',
+    name: 'ActivityProfiler',
+    title: 'ActivityProfiler-Desktop',
+    status: 'Open Source · Desktop',
+    label: 'Personal Project',
+    url: 'https://github.com/akshhq/ActivityProfiler-Desktop',
+    action: 'View Source',
+    metric: 'Desktop Analytics · Python',
+    summary: 'Privacy-first Windows desktop application for local application and browser usage reports.',
+    highlights: [
+      'Privacy-first telemetry - records application and browser usage locally without cloud dependencies.',
+      'Packaged desktop app - Python, Tkinter, SQLite, and Windows installer.',
+      'Visual reports - Matplotlib usage breakdowns and CSV export.',
+    ],
+    stack: ['Python', 'Tkinter', 'SQLite', 'Matplotlib'],
+    skills: ['Python', 'SQL', 'Git', 'GitHub'],
+  },
+  {
     id: 'resqnet',
     name: 'ResQNet',
     title: 'ResQNet',
@@ -323,6 +313,25 @@ export const projects = [
     stack: ['FastAPI', 'WebSockets', 'Leaflet.js', 'REST APIs'],
     skills: ['Full-Stack Development', 'REST APIs', 'Python', 'Git', 'GitHub'],
   },
+  {
+    id: 'lovybee',
+    name: 'LovyBee',
+    title: 'LovyBee - 3D Creations & Beauty / Lifestyle',
+    status: 'Preview · E-Commerce',
+    label: 'AkshHQ · Client Project',
+    url: 'https://aksh.is-a.dev/Lovybee/',
+    source: 'https://github.com/akshhq/Lovybee',
+    action: 'Live Preview',
+    metric: 'Next.js + TypeScript · Dual-collection product catalogue',
+    summary: 'Custom storefront for sculptural 3D-printed objects and everyday beauty essentials, with interactive discovery and product galleries.',
+    highlights: [
+      'Distinctive collection experiences - warm bronze and soft lilac, responsive hero carousel, 3D card galleries and catalogue filters.',
+      'Product detail experience - variant selection where available, image carousel, fullscreen viewing and browser-local wishlist.',
+      'Commercial roadmap - Shopify-backed catalogue and hosted checkout, with Razorpay and shipping integration pending merchant setup and testing.',
+    ],
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Motion'],
+    skills: ['React', 'HTML5', 'CSS3', 'JavaScript', 'Git', 'GitHub', 'Responsive UI', 'Mobile-First', 'SEO Basics', 'Product UI'],
+  },
 ]
 
 export const studio = [
@@ -331,12 +340,6 @@ export const studio = [
     title: 'Himroots Wellness',
     summary: 'React 19 · TypeScript · Supabase · Razorpay',
     status: 'Preview',
-  },
-  {
-    id: 'guchhi',
-    title: 'Guchhi Himalayan Produce',
-    summary: 'Node.js · PostgreSQL · Prisma · Redis',
-    status: 'Live',
   },
   {
     id: 'maurice',
@@ -349,6 +352,12 @@ export const studio = [
     title: 'Boat Link Medical (UAE)',
     summary: '120+ SKUs · Zero-reload JS Filters',
     status: 'Live',
+  },
+  {
+    id: 'lovybee',
+    title: 'LovyBee',
+    summary: 'Next.js · TypeScript · Product catalogue',
+    status: 'Preview',
   },
 ]
 

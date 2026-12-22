@@ -303,6 +303,31 @@ body {
 .project-media:hover span {
   background: #7621b0;
 }
+.usage-art {
+  aspect-ratio: 1360/844;
+  position: relative;
+  max-height: 47svh;
+  overflow: hidden;
+  border-radius: 28px;
+  background: linear-gradient(130deg, #111323, #1e2440 75%, #2d3054);
+}
+.usage-art small {
+  color: #c0cbff;
+}
+.usage-bars {
+  position: absolute;
+  inset: 10% 6% 28%;
+  display: flex;
+  align-items: flex-end;
+  gap: 1.5%;
+  background: repeating-linear-gradient(0deg, #adbdff23 0 1px, transparent 1px 25%);
+}
+.usage-bars i {
+  flex: 1;
+  height: var(--h);
+  background: linear-gradient(#bad7ff, #6a78de);
+  border-radius: 4px 4px 0 0;
+}
 .telemetry {
   aspect-ratio: 1360/844;
   max-height: 47svh;

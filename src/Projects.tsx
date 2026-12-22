@@ -8,6 +8,21 @@ import { projects } from './profile'
 type Project = (typeof projects)[number]
 
 function ProjectMedia({ project, open }: { project: Project; open: () => void }) {
+  if (project.id === 'activityprofiler')
+    return (
+      <div className="usage-art" role="img" aria-label="Illustration of ActivityProfiler local usage reports">
+        <div className="usage-bars" aria-hidden="true">
+          {[28, 45, 70, 54, 30, 77, 89, 55, 40, 30, 45, 73, 100, 66, 87, 53, 31, 40, 62, 49, 80, 35, 24, 19].map((height, index) => (
+            <i key={index} style={{ '--h': height + '%' } as React.CSSProperties} />
+          ))}
+        </div>
+        <div className="risk-track">
+          <span>Local<small>App activity</small></span>
+          <span>SQLite<small>Storage</small></span>
+          <span>CSV<small>Export</small></span>
+        </div>
+      </div>
+    )
   if (project.id === 'resqnet')
     return (
       <div
@@ -94,9 +109,16 @@ function ProjectCard({ project, index, total, progress, open }: CardProps) {
               <button onClick={() => open('details')} className="text-link" aria-haspopup="dialog">
                 Engineering highlights
               </button>
-              <a className="text-link" href={'akshhq.html#' + project.id}>
-                Case study <ArrowUpRight size={16} />
-              </a>
+              {'source' in project && project.source && (
+                <a className="text-link" href={project.source} target="_blank" rel="noreferrer">
+                  Source Code <ArrowUpRight size={16} />
+                </a>
+              )}
+              {project.id !== 'resqnet' && project.id !== 'activityprofiler' && (
+                <a className="text-link" href={'akshhq.html#' + project.id}>
+                  Case study <ArrowUpRight size={16} />
+                </a>
+              )}
             </div>
           </div>
           <ProjectMedia project={project} open={() => open('gallery')} />
