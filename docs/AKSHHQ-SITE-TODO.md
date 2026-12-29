@@ -15,7 +15,7 @@ The public site keeps the established black/ice typography, purple-accented call
 ## Next steps
 - [x] Public delivery diagnostics disabled in production Apps Script version 3; existing endpoint retained.
 - [x] Updated layout, copy and delivery reviewed; release authorized.
-- [ ] Verify GitHub Pages serves the latest approved release after publishing.
+- [x] Verified GitHub Pages serves the updated AkshHQ positioning, navigation and connected enquiry form.
 - [ ] Confirm portfolio project links and commercial capabilities as client projects launch.
 - [ ] Configure the future akshhq.com domain only after acquisition; update the canonical URL, structured data, sitemap and redirects as appropriate.
 - [ ] Once the domain is acquired and verified, migrate delivery to a branded Resend sending address through a secure server-side handler; keep the API key server-side, add SPF/DKIM and verify delivery before switching the form.
