@@ -852,6 +852,16 @@
         </div>
       </section>
     </main>
+    <dialog id="brief-receipt" class="brief-receipt" aria-labelledby="brief-receipt-title" aria-describedby="brief-receipt-text">
+      <span class="brief-receipt-check" aria-hidden="true">✓</span>
+      <h2 id="brief-receipt-title">Enquiry received.</h2>
+      <p id="brief-receipt-text">Thank you for reaching out. We’ll get back to you using the email you provided.</p>
+      <div class="brief-receipt-code"><span>YOUR REFERENCE CODE</span><strong id="brief-reference"></strong></div>
+      <div class="brief-receipt-actions">
+        <button type="button" class="outline-link" id="brief-reference-copy">Copy reference</button>
+        <button type="button" class="contact-btn" id="brief-receipt-close">Done</button>
+      </div>
+    </dialog>
     <footer
       class="content-width flex flex-wrap items-center justify-between gap-6 border-t border-ice/20 py-7 text-sm font-light text-ice/80"
     >

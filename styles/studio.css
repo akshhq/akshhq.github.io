@@ -743,3 +743,15 @@
 .brief-consent { display: flex; gap: .75rem; align-items: flex-start; margin-bottom: 1rem; color: #c1ccd5; font-size: .9rem; line-height: 1.5; }
 .brief-consent input { accent-color: #a855f7; width: 1.15rem; height: 1.15rem; margin-top: .15rem; flex: 0 0 auto; }
 .brief-actions .contact-btn[disabled] { opacity: .55; cursor: wait; }
+
+/* In-page confirmation of a verified enquiry receipt. */
+.brief-receipt { width:min(92vw,460px); max-height:90vh; overflow:auto; margin:auto; padding:clamp(1.4rem,5vw,2.4rem); color:#d7e2ea; background:#161616; border:1px solid #d7e2ea55; border-radius:24px; box-shadow:0 24px 90px #0008; text-align:left; }
+.brief-receipt::backdrop { background:#070707bb; backdrop-filter:blur(4px); }
+.brief-receipt-check { display:grid; place-items:center; width:3rem; height:3rem; margin-bottom:1.25rem; border:1px solid #d6a0f5; border-radius:50%; color:#d6a0f5; font-size:1.65rem; }
+.brief-receipt h2 { margin:0 0 .65rem; font-size:clamp(1.7rem,5vw,2.25rem); line-height:1.15; font-weight:500; }
+.brief-receipt p { margin:0 0 1.3rem; color:#b9c5cf; line-height:1.55; }
+.brief-receipt-code { padding:1rem; background:#0c0c0c; border:1px solid #d7e2ea30; border-radius:12px; }
+.brief-receipt-code span { display:block; color:#b9c5cf; letter-spacing:.1em; font-size:.72rem; }
+.brief-receipt-code strong { display:block; margin-top:.35rem; font:600 1.3rem monospace; color:#e8c4ff; user-select:all; }
+.brief-receipt-actions { display:flex; flex-wrap:wrap; gap:.8rem; margin-top:1.2rem; }
+.brief-receipt-actions button { flex:1; justify-content:center; min-height:44px; }
