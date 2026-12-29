@@ -126,15 +126,39 @@
   })
 
   const type = document.querySelector('#brief-type')
-  const clearStatus = () => {
-    document.querySelector('#brief-status').textContent = ''
+  const notes = document.querySelector('#brief-notes')
+  const feature = document.querySelector('#brief-features')
+  const featureLabel = document.querySelector('#brief-features-label')
+  const status = document.querySelector('#brief-status')
+  const clearStatus = () => { status.textContent = '' }
+  const context = {
+    'E-commerce Solutions': ['Products and selling requirements', 'Catalogue size, checkout, inventory or fulfilment'],
+    'Business Automation & Software': ['Workflow or system requirements', 'Current manual process, tools, user roles and integrations'],
+    'Product catalogue website': ['Catalogue requirements', 'Product count, categories, filters and enquiry needs'],
+    'Business website': ['Website requirements', 'Pages, services, enquiries and existing brand assets'],
+    'Website refresh & optimization': ['Improvements needed', 'Current problems, speed, navigation, content or search'],
+    'Custom software & API integration': ['Software requirements', 'User roles, data, reports, APIs and existing platforms'],
+    'Hosting & maintenance': ['Hosting and support requirements', 'Current provider, site stack and maintenance needs'],
+    'Technical consulting': ['Technical questions', 'Architecture decisions, constraints or blockers'],
+    'Other project': ['Additional requirements', 'Tell us what else you need']
+  }
+  function refreshBrief() {
+    const [label, placeholder] = context[type.value] ?? context['Other project']
+    featureLabel.textContent = label
+    feature.placeholder = placeholder
+    clearStatus()
   }
   document.querySelectorAll('[data-brief]').forEach((link) => {
     link.addEventListener('click', () => {
       type.value = link.dataset.brief
-      clearStatus()
+      if (!type.value) type.value = 'Other project'
+      refreshBrief()
     })
   })
-  type.addEventListener('change', clearStatus)
-  document.querySelector('#brief-notes').addEventListener('input', clearStatus)
+  type.addEventListener('change', refreshBrief)
+  document.querySelector('.brief-form').addEventListener('input', event => {
+    if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement) event.target.setCustomValidity('')
+    clearStatus()
+  })
+  refreshBrief()
 })()

@@ -3,11 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport" />
-    <title>AkshHQ | Business Websites, Catalogues &amp; Storefronts</title>
-    <meta
-      content="AkshHQ is Aksh Kumar’s independent web studio. Get a business website, a searchable product catalogue, or a refresh of your existing site."
-      name="description"
-    />
+    <title>AkshHQ | E-commerce Solutions &amp; Business Automation</title>
+    <meta name="description" content="AkshHQ is an independent technology studio building custom storefronts, business automation, software and reliable digital experiences for growing businesses." />
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link
@@ -22,11 +19,14 @@
     <link href="media files/AHQ_favicon.png" rel="apple-touch-icon" />
     <link href="https://aksh.is-a.dev/akshhq.html" rel="canonical" />
     <meta content="https://aksh.is-a.dev/akshhq.html" property="og:url" />
-    <meta content="AkshHQ | Websites that make it easier to buy from you" property="og:title" />
+    <meta content="AkshHQ | Digital commerce. Smarter business systems." property="og:title" />
     <meta
-      content="Business websites, searchable catalogues, and website refreshes by Aksh Kumar."
+      content="E-commerce solutions, business automation and custom software by AkshHQ."
       property="og:description"
     />
+      <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "AkshHQ", "url": "https://aksh.is-a.dev/akshhq.html", "logo": "https://aksh.is-a.dev/media%20files/AHQ_favicon.png", "description": "Independent technology studio providing e-commerce solutions and business automation.", "sameAs": ["https://www.linkedin.com/company/akshhq/", "https://www.instagram.com/akshhqstudio/"], "founder": {"@type": "Person", "name": "Aksh Kumar"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "AkshHQ solutions", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "E-commerce Solutions"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Business Automation & Software"}}]}}</script>
   </head>
   <body>
     <svg aria-hidden="true" class="hidden" xmlns="http://www.w3.org/2000/svg">
@@ -117,12 +117,10 @@
             <svg class="icon" aria-hidden="true"><use href="#icon-ArrowLeft"></use></svg>
             Portfolio
           </a>
-          <a href="#scope">Services</a>
-          <a href="#projects">All work</a>
-          <a href="https://github.com/akshhq" target="_blank" rel="noreferrer">
-            GitHub
-            <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
-          </a>
+          <a href="#scope">Solutions</a>
+          <a href="#projects">Work</a>
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
         </div>
         <a class="ml-auto md:ml-0" href="#contact">
           Contact
@@ -139,11 +137,16 @@
     </header>
     <main id="main" class="overflow-x-clip">
       <section class="studio-hero" id="hero">
-        <h1 class="hero-heading">
-          <span>AkshHQ</span>
-          <span>Studio</span>
-        </h1>
-        <div class="showcase" role="region" aria-roledescription="carousel" aria-label="Featured websites">
+        <h1 class="hero-heading"><span>AkshHQ</span> <span>Studio</span></h1>
+        <div class="studio-intro">
+          <p class="studio-statement">Digital commerce. Smarter business systems.</p>
+          <p class="hero-intro">We build websites, online stores and automation systems that help growing businesses sell, operate and scale.</p>
+          <div class="studio-hero-actions">
+            <a class="contact-btn" href="#contact">Discuss your project <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
+            <a href="#scope" class="text-link">Explore solutions <svg class="icon" aria-hidden="true"><use href="#icon-ArrowDown"></use></svg></a>
+          </div>
+        </div>
+        <div class="showcase" role="region" aria-roledescription="carousel" aria-label="Selected projects">
           <div class="screens" id="screens">
             <a class="screen" data-position="center" href="#himroots" tabindex="0">
               <img
@@ -203,7 +206,7 @@
             <button
               class="round-btn"
               type="button"
-              aria-label="Previous website"
+              aria-label="Previous project"
               aria-controls="screens"
               data-step="-1"
             >
@@ -218,7 +221,7 @@
             <button
               class="round-btn"
               type="button"
-              aria-label="Next website"
+              aria-label="Next project"
               aria-controls="screens"
               data-step="1"
             >
@@ -226,79 +229,57 @@
             </button>
           </div>
         </div>
-        <div class="studio-intro">
-          <p class="hero-intro">Websites that make it easier to buy from you.</p>
-          <a href="#projects" class="text-link">
-            See all work
-            <svg class="icon" aria-hidden="true"><use href="#icon-ArrowDown"></use></svg>
-          </a>
-        </div>
-        <div class="studio-cta">
-          <a class="contact-btn" href="#contact">Start a project</a>
-          <a href="index.html" class="text-link">
-            By Aksh Kumar
-            <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
-          </a>
-        </div>
+
       </section>
-      <section id="scope" aria-labelledby="scope-title" class="section-panel bg-white text-ink">
-        <h2 id="scope-title" class="title mb-14 md:mb-24">Services</h2>
-        <div class="columns-pair mx-auto max-w-[1250px]">
-          <div>
-            <h3 class="subhead">What I can build for you</h3>
-            <p class="mt-6 font-light text-lg md:text-xl text-ink/80 max-w-lg leading-relaxed">
-              I’m
-              <a class="underline" href="index.html">Aksh Kumar</a>
-              , the developer behind AkshHQ. I build websites that show customers what you sell and make it easy
-              to get in touch.
-            </p>
-          </div>
-          <div class="services">
-            <a class="service" href="#maurice">
-              <div>
-                <h3>Product catalogues</h3>
-                <p>
-                  Put the products from your PDF or WhatsApp list on a site people can search and browse on
-                  their phones.
-                </p>
+      <section id="scope" aria-labelledby="scope-title" class="section-panel bg-white text-ink studio-solutions">
+        <div class="studio-section-inner">
+          <header class="studio-section-heading">
+            <p class="studio-eyebrow">What we do / 01</p>
+            <h2 id="scope-title" class="title">Solutions</h2>
+            <p>Two core capabilities. One approach: turn the right technology into something your business can actually use.</p>
+          </header>
+          <div class="solution-grid">
+            <article class="solution-card solution-commerce">
+              <div class="solution-visual commerce-visual" aria-hidden="true">
+                <div class="solution-window"><span></span><span></span><span></span><img src="./artwork/work/lovybee.jpg" alt="" width="1360" height="844" loading="lazy"></div>
+                <div class="visual-tag">Catalogue <span>→</span> Cart <span>→</span> Orders</div>
               </div>
-              <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
-            </a>
-            <a class="service" href="#contact" data-brief="Business website">
-              <div>
-                <h3>Business websites</h3>
-                <p>Show what you do, give customers a clear way to enquire, and launch on your own domain.</p>
+              <div class="solution-content">
+                <p class="studio-eyebrow">01 / Sell smarter</p>
+                <h3>E-commerce<br>Solutions</h3>
+                <p>Build a better path from product discovery to enquiry or checkout, designed for your brand and operations.</p>
+                <ul><li>Searchable catalogues and custom storefronts</li><li>Payments, inventory and fulfilment integrations</li><li>Store modernization, accessibility and performance</li></ul>
+                <a class="solution-link" href="#contact" data-brief="E-commerce Solutions">Build your store <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
               </div>
-              <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
-            </a>
-            <a class="service" href="#lovybee">
-              <div>
-                <h3>Storefronts</h3>
-                <p>
-                  Build a catalogue that sends shoppers to a marketplace or scope a store with its own checkout.
-                </p>
+            </article>
+            <article class="solution-card solution-automation">
+              <div class="solution-visual automation-visual" role="img" aria-label="Illustrative business workflow: enquiries and orders feed a validation step, then synchronize with a dashboard and notifications.">
+                <div class="flow-caption">Illustrative workflow</div>
+                <div class="flow-graph">
+                  <div class="flow-column"><span><small>01</small> Enquiry</span><span><small>02</small> Order</span></div>
+                  <div class="flow-connector" aria-hidden="true">→</div>
+                  <div class="flow-core"><span class="flow-core-icon" aria-hidden="true">✳</span><b>Process</b><small>Validate &amp; sync</small></div>
+                  <div class="flow-connector" aria-hidden="true">→</div>
+                  <div class="flow-column"><span><small>03</small> Dashboard</span><span><small>04</small> Notify</span></div>
+                </div>
               </div>
-              <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
-            </a>
-            <a class="service" href="#contact" data-brief="Website refresh">
-              <div>
-                <h3>Website refreshes</h3>
-                <p>
-                  Keep the site you have and fix the parts getting in the way, from mobile layout to navigation
-                  and enquiry links.
-                </p>
+              <div class="solution-content">
+                <p class="studio-eyebrow">02 / Operate smarter</p>
+                <h3>Business Automation<br>&amp; Software</h3>
+                <p>Connect your workflows and build practical software around the way your business already operates.</p>
+                <ul><li>CRM, ERP modules and internal dashboards</li><li>Order, lead, reporting and notification workflows</li><li>Purpose-built applications and API integrations</li></ul>
+                <a class="solution-link" href="#contact" data-brief="Business Automation &amp; Software">Automate your business <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
               </div>
-              <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
-            </a>
+            </article>
           </div>
         </div>
       </section>
       <section
         id="projects"
-        class="section-panel bg-ink relative -mt-10 md:-mt-14"
+        class="section-panel bg-ink studio-work"
         aria-labelledby="projects-title"
       >
-        <h2 id="projects-title" class="title hero-heading">Projects</h2>
+        <div class="studio-work-heading"><p class="studio-eyebrow">Selected work / 02</p><h2 id="projects-title" class="title hero-heading">Projects</h2><p>Real work, from product-led commerce to business websites and interactive tools.</p></div>
         <div class="filters" role="group" aria-label="Filter studio works">
           <button aria-pressed="true" class="skill interactive chip" data-filter="all" type="button">
             All Works
@@ -313,20 +294,138 @@
             <span>4</span>
           </button>
           <button aria-pressed="false" class="skill interactive chip" data-filter="fullstack" type="button">
-            Full-Stack &amp; Systems
+            Systems &amp; Integrations
             <span>2</span>
           </button>
           <button aria-pressed="false" class="skill interactive chip" data-filter="campus" type="button">
-            Campus &amp; OSS
+            Campus Projects
             <span>1</span>
           </button>
         </div>
         <div class="projects-grid mx-auto max-w-[1420px]">
+          <article class="project-card proj-card" id="lovybee" data-categories="ecommerce">
+            <div class="project-heading">
+              <div class="grow">
+                <p class="case-status">Storefront in development</p>
+                <h3><a href="https://lovybee.vercel.app/" target="_blank" rel="noreferrer">LovyBee</a></h3>
+              </div>
+              <a href="https://lovybee.vercel.app/" class="outline-link" rel="noreferrer" target="_blank">
+                View site <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
+              </a>
+            </div>
+            <div class="project-body">
+              <div class="project-copy">
+                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">Skin care &amp; Beauty · Lifestyle</p>
+                <p class="mt-3 font-light text-ice/85 lg:text-lg">A responsive direct-to-consumer shop with two distinctive collections, searchable product listings, detailed galleries, persistent cart and wishlist, and a customer checkout flow. Live payments and order fulfilment remain pending.</p>
+                <div class="my-5 flex flex-wrap gap-2">
+                  <span class="skill">Next.js</span>
+                  <span class="skill">React</span>
+                  <span class="skill">TypeScript</span>
+                  <span class="skill">Tailwind CSS</span>
+                  <span class="skill">Motion</span>
+                  <span class="skill">WooCommerce integration</span>
+                </div>
+                <div class="flex flex-wrap gap-x-5 gap-y-3 items-center">
+                  <a href="https://lovybee.vercel.app/" class="text-link domain-link" rel="noreferrer" target="_blank">lovybee.vercel.app <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
+                  <a href="https://github.com/akshhq/Lovybee" class="text-link" rel="noreferrer" target="_blank">Source Code <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
+                </div>
+              </div>
+              <button type="button" class="project-media" aria-haspopup="dialog" aria-label="Enlarge LovyBee screenshots">
+                <img width="1360" height="844" loading="lazy" src="./artwork/work/lovybee.jpg" alt="LovyBee homepage" />
+                <span><svg class="icon" aria-hidden="true"><use href="#icon-Maximize2"></use></svg></span>
+              </button>
+            </div>
+            <details class="case-notes">
+              <summary class="text-link">Project details <svg class="icon" aria-hidden="true"><use href="#icon-Plus"></use></svg></summary>
+              <h4>LovyBee — Beauty and Lifestyle commerce</h4>
+              <ul class="proj-points">
+                <li>Brand-led mobile and desktop layouts, campaign slider and collection-specific design systems.</li>
+                <li>Search, category filters, variant selection, product galleries and custom 3D-print enquiries.</li>
+                <li>Pre-rendered catalogue pages with a persistent cart, quantity controls and a checkout flow. The WooCommerce connection and merchant payment/fulfilment activation are pending.</li>
+              </ul>
+            </details>
+          </article>
+          <article class="project-card proj-card" id="himroots" data-categories="ecommerce fullstack b2b">
+            <div class="project-heading">
+              <div class="grow">
+                <p class="case-status">Storefront in development</p>
+                <h3>
+                  <a href="https://him-roots.vercel.app/" target="_blank" rel="noreferrer">Himroots Wellness</a>
+                </h3>
+              </div>
+              <a href="https://him-roots.vercel.app/" class="outline-link" rel="noreferrer" target="_blank">
+                View site
+                <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
+              </a>
+            </div>
+            <div class="project-body">
+              <div class="project-copy">
+                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">Himalayan Food &amp; Wellness · D2C</p>
+                <p class="mt-3 font-light text-ice/85 lg:text-lg">A black-and-gold digital storefront for Himalayan food and wellness products, with region-based discovery, searchable collections, detailed product pages and pack-size selection. Online ordering is not yet available.</p>
+                <div class="my-5 flex flex-wrap gap-2">
+                  <span class="skill">React</span>
+                  <span class="skill">TypeScript</span>
+                  <span class="skill">CSS3</span>
+                  <span class="skill">esbuild</span>
+                  <span class="skill">PHP / MySQL</span>
+                  <span class="skill">Responsive commerce</span>
+                </div>
+                <div class="flex flex-wrap gap-x-5 gap-y-3 items-center">
+                  <a
+                    href="https://him-roots.vercel.app/"
+                    class="text-link domain-link"
+                    rel="noreferrer"
+                    target="_blank"
+                  >
+                    him-roots.vercel.app/
+                    <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
+                  </a>
+                  <a
+                    href="https://www.instagram.com/himroots.wellness/"
+                    class="text-link"
+                    rel="noreferrer"
+                    target="_blank"
+                  >
+                    @himroots.wellness
+                    <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
+                  </a>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="project-media"
+                aria-haspopup="dialog"
+                aria-label="Enlarge Himroots Wellness screenshots"
+              >
+                <img
+                  width="1360"
+                  height="844"
+                  loading="lazy"
+                  src="./artwork/work/himroots.jpg"
+                  alt="Himroots Wellness homepage"
+                />
+                <span>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-Maximize2"></use></svg>
+                </span>
+              </button>
+            </div>
+            <details class="case-notes">
+              <summary class="text-link">
+                Project details
+                <svg class="icon" aria-hidden="true"><use href="#icon-Plus"></use></svg>
+              </summary>
+              <h4>Himroots Wellness — Regional product discovery</h4>
+              <ul class="proj-points">
+                <li>Regional collections, product search, pack pricing, product galleries and responsive shopping interfaces.</li>
+                <li>Fast static storefront with responsive WebP assets, mobile navigation and black-and-gold visual identity.</li>
+                <li>Account, cart, wishlist and checkout infrastructure has been prepared separately; displayed prices are indicative and payments and fulfilment are not live.</li>
+              </ul>
+            </details>
+          </article>
           <article class="project-card proj-card" id="maurice" data-categories="b2b">
             <div class="project-heading">
-              <span class="big-number" aria-hidden="true">01</span>
               <div class="grow">
-                <p class="case-status">Live in Production</p>
+                <p class="case-status">Live in production</p>
                 <h3>
                   <a href="https://mauriceappliances.in/" target="_blank" rel="noreferrer">
                     Maurice Appliances
@@ -334,22 +433,19 @@
                 </h3>
               </div>
               <a href="https://mauriceappliances.in/" class="outline-link" rel="noreferrer" target="_blank">
-                Live Site
+                View site
                 <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
               </a>
             </div>
             <div class="project-body">
               <div class="project-copy">
-                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">
-                  Client · B2C/B2B Corporate
-                </p>
-                <p class="mt-3 font-light text-ice/85 lg:text-lg">
-                  Customers can browse 132 appliances, filter by product specifications, and find the right
-                  model without paging through a PDF.
-                </p>
+                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">Home &amp; Kitchen Appliances · B2B / B2C</p>
+                <p class="mt-3 font-light text-ice/85 lg:text-lg">A responsive catalogue for 132 appliances across 11 categories. Buyers can narrow the range using price, power and capacity filters, view individual specifications and find dealership or support options.</p>
                 <div class="my-5 flex flex-wrap gap-2">
-                  <span class="skill">Product catalogue</span>
-                  <span class="skill">Mobile navigation</span>
+                  <span class="skill">HTML5</span>
+                  <span class="skill">CSS3</span>
+                  <span class="skill">JavaScript</span>
+                  <span class="skill">Faceted filters</span>
                   <span class="skill">SEO</span>
                   <span class="skill">Netlify</span>
                 </div>
@@ -388,152 +484,38 @@
                 Project details
                 <svg class="icon" aria-hidden="true"><use href="#icon-Plus"></use></svg>
               </summary>
-              <h4>Maurice Appliances — Official Brand Website</h4>
+              <h4>Maurice Appliances — Product catalogue and brand website</h4>
               <ul class="proj-points">
-                <li>Reworked the catalogue and built the homepage product finder.</li>
-                <li>
-                  Matched product images and information to source catalogues and improved mobile navigation.
-                </li>
-                <li>Prepared product pages for search and deployed the site to its custom domain.</li>
-              </ul>
-            </details>
-          </article>
-          <article class="project-card proj-card" id="himroots" data-categories="ecommerce fullstack b2b">
-            <div class="project-heading">
-              <span class="big-number" aria-hidden="true">02</span>
-              <div class="grow">
-                <p class="case-status">Flagship · In Preview</p>
-                <h3>
-                  <a href="https://aksh.is-a.dev/HimRoots/" target="_blank" rel="noreferrer">Himroots Wellness</a>
-                </h3>
-              </div>
-              <a href="https://aksh.is-a.dev/HimRoots/" class="outline-link" rel="noreferrer" target="_blank">
-                Live Preview
-                <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
-              </a>
-            </div>
-            <div class="project-body">
-              <div class="project-copy">
-                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">
-                  E-Commerce · Botanical D2C
-                </p>
-                <p class="mt-3 font-light text-ice/85 lg:text-lg">
-                  A storefront for Himalayan sea buckthorn products pairs a seven-chapter botanical guide with a
-                  shopping cart and Razorpay checkout.
-                </p>
-                <div class="my-5 flex flex-wrap gap-2">
-                  <span class="skill">React 19</span>
-                  <span class="skill">TypeScript</span>
-                  <span class="skill">Vite 8</span>
-                  <span class="skill">Tailwind v4</span>
-                  <span class="skill">Zustand</span>
-                  <span class="skill">Node.js</span>
-                  <span class="skill">Supabase</span>
-                  <span class="skill">Razorpay</span>
-                </div>
-                <div class="flex flex-wrap gap-x-5 gap-y-3 items-center">
-                  <a
-                    href="https://aksh.is-a.dev/HimRoots/"
-                    class="text-link domain-link"
-                    rel="noreferrer"
-                    target="_blank"
-                  >
-                    aksh.is-a.dev/HimRoots/
-                    <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
-                  </a>
-                  <a
-                    href="https://www.instagram.com/himroots.wellness/"
-                    class="text-link"
-                    rel="noreferrer"
-                    target="_blank"
-                  >
-                    @himroots.wellness
-                    <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
-                  </a>
-                </div>
-              </div>
-              <button
-                type="button"
-                class="project-media"
-                aria-haspopup="dialog"
-                aria-label="Enlarge Himroots Wellness screenshots"
-              >
-                <img
-                  width="1360"
-                  height="844"
-                  loading="lazy"
-                  src="./artwork/work/himroots.jpg"
-                  alt="Himroots Wellness homepage"
-                />
-                <span>
-                  <svg class="icon" aria-hidden="true"><use href="#icon-Maximize2"></use></svg>
-                </span>
-              </button>
-            </div>
-            <details class="case-notes">
-              <summary class="text-link">
-                Project details
-                <svg class="icon" aria-hidden="true"><use href="#icon-Plus"></use></svg>
-              </summary>
-              <h4>Himroots Wellness — High-Himalayan Sea Buckthorn Platform</h4>
-              <ul class="proj-points">
-                <li>
-                  <strong>Botanical Monograph</strong>
-                  — 7-chapter archive (
-                  <code>/about-sea-buckthorn</code>
-                  ) on Ladakh &amp; Spiti
-                  <i>Hippophae rhamnoides</i>
-                  at 12,000+ ft.
-                </li>
-                <li>
-                  <strong>Dynamic Brand Sync</strong>
-                  —
-                  <code>IntersectionObserver</code>
-                  + Zustand coordinates single logo from hero to sticky navbar.
-                </li>
-                <li>
-                  <strong>Modern SPA</strong>
-                  — React 19, TypeScript, Vite 8, React Router v7, Tailwind CSS v4, and persistent cart.
-                </li>
-                <li>
-                  <strong>Verified Checkout</strong>
-                  — Node.js + Express backend, Supabase PostgreSQL, PL/pgSQL order IDs (
-                  <code>HM-YYYYMMDD-XXXX</code>
-                  ), and HMAC-SHA256 Razorpay verification.
-                </li>
+                <li>Structured product data, consistent model pages, searchable catalogue and a homepage appliance finder.</li>
+                <li>Responsive product filters, specification views and category navigation for customers and dealers.</li>
+                <li>Dealer information, warranty and service request interfaces, product literature and custom-domain deployment.</li>
               </ul>
             </details>
           </article>
           <article class="project-card proj-card" id="boatlink" data-categories="b2b">
             <div class="project-heading">
-              <span class="big-number" aria-hidden="true">03</span>
               <div class="grow">
-                <p class="case-status">Live in Production</p>
+                <p class="case-status">Live in production</p>
                 <h3>
                   <a href="https://boatlinkmed.com/" target="_blank" rel="noreferrer">Boat Link Medical</a>
                 </h3>
               </div>
               <a href="https://boatlinkmed.com/" class="outline-link" rel="noreferrer" target="_blank">
-                Live Site
+                View site
                 <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
               </a>
             </div>
             <div class="project-body">
               <div class="project-copy">
-                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">
-                  Client · UAE B2B Catalogue
-                </p>
-                <p class="mt-3 font-light text-ice/85 lg:text-lg">
-                  A UAE distributor’s buyers can search 120+ medical products, compare specifications and
-                  request a quote on WhatsApp.
-                </p>
+                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">Medical Equipment · UAE B2B Catalogue</p>
+                <p class="mt-3 font-light text-ice/85 lg:text-lg">A corporate catalogue for a Dubai medical equipment distributor, with 100+ products across specialist categories, searchable specifications and direct enquiry options for healthcare institutions.</p>
                 <div class="my-5 flex flex-wrap gap-2">
                   <span class="skill">HTML5</span>
                   <span class="skill">CSS3</span>
-                  <span class="skill">Vanilla JS</span>
-                  <span class="skill">UI/UX Design</span>
+                  <span class="skill">Vanilla JavaScript</span>
+                  <span class="skill">Catalogue UI</span>
                   <span class="skill">SEO</span>
-                  <span class="skill">WhatsApp API</span>
+                  <span class="skill">WhatsApp enquiries</span>
                 </div>
                 <div class="flex flex-wrap gap-x-5 gap-y-3 items-center">
                   <a
@@ -570,33 +552,18 @@
                 Project details
                 <svg class="icon" aria-hidden="true"><use href="#icon-Plus"></use></svg>
               </summary>
-              <h4>Boat Link Medical Equipment Website</h4>
+              <h4>Boat Link Medical — Supplier catalogue and enquiries</h4>
               <ul class="proj-points">
-                <li>
-                  <strong>Rapid Delivery</strong>
-                  — Engineered from scratch in 5 days for a UAE trading firm (120+ surgical &amp; diagnostic
-                  products).
-                </li>
-                <li>
-                  <strong>Zero-Reload Filtering</strong>
-                  — Instant division and text search across 15 medical sectors in lightweight vanilla JS.
-                </li>
-                <li>
-                  <strong>Interactive RFQ Modals</strong>
-                  — Spec lightboxes dispatching direct WhatsApp quote requests to UAE sales reps.
-                </li>
-                <li>
-                  <strong>Full Handover</strong>
-                  — Brand logo designed from scratch, on-page SEO, domain configuration, and hosting deployment.
-                </li>
+                <li>A responsive catalogue designed for diagnostic, surgical, ICU, laboratory and specialty equipment.</li>
+                <li>Category-based browsing with product details, instant search and lightweight JavaScript filtering.</li>
+                <li>Clear contact paths by phone, email and WhatsApp so prospective buyers can request information directly.</li>
               </ul>
             </details>
           </article>
           <article class="project-card proj-card" id="mauricesolar" data-categories="b2b fullstack">
             <div class="project-heading">
-              <span class="big-number" aria-hidden="true">04</span>
               <div class="grow">
-                <p class="case-status">Live in Production</p>
+                <p class="case-status">Live in production</p>
                 <h3>
                   <a href="https://mauricesolar.com/" target="_blank" rel="noreferrer">
                     Maurice Solar
@@ -609,24 +576,20 @@
                 rel="noreferrer"
                 target="_blank"
               >
-                Live Site
+                View site
                 <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
               </a>
             </div>
             <div class="project-body">
               <div class="project-copy">
-                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">
-                  Clean-Tech · Engineering Portal
-                </p>
-                <p class="mt-3 font-light text-ice/85 lg:text-lg">
-                  Homeowners can size a rooftop solar system, estimate savings over 25 years and send their
-                  requirements for a quote.
-                </p>
+                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">Clean technology · Solar lead generation</p>
+                <p class="mt-3 font-light text-ice/85 lg:text-lg">An interactive solar business website with an ROI and sizing calculator, service information, installation projects, product pages and a feasibility enquiry flow for residential and commercial customers.</p>
                 <div class="my-5 flex flex-wrap gap-2">
-                  <span class="skill">HTML5/CSS3</span>
-                  <span class="skill">Vanilla JS</span>
-                  <span class="skill">Solar Math Engine</span>
-                  <span class="skill">Clean-Tech UX</span>
+                  <span class="skill">HTML5</span>
+                  <span class="skill">CSS3</span>
+                  <span class="skill">JavaScript</span>
+                  <span class="skill">Interactive calculators</span>
+                  <span class="skill">Lead generation</span>
                 </div>
                 <div class="flex flex-wrap gap-x-5 gap-y-3 items-center">
                   <a
@@ -663,58 +626,37 @@
                 Project details
                 <svg class="icon" aria-hidden="true"><use href="#icon-Plus"></use></svg>
               </summary>
-              <h4>Maurice Solar — Clean-Tech Energy Solutions</h4>
+              <h4>Maurice Solar — Solar feasibility and business website</h4>
               <ul class="proj-points">
-                <li>
-                  <strong>Enterprise Scale</strong>
-                  — Himachal Pradesh solar firm (2,000+ rooftop heaters, 355+ on-grid installs, PM Surya Ghar
-                  vendor).
-                </li>
-                <li>
-                  <strong>Solar Savings Engine</strong>
-                  — Computes kW system sizing, 25-year savings, roof area, and CO₂ offset with WhatsApp quote
-                  dispatch.
-                </li>
-                <li>
-                  <strong>Energy Flow Visualizer</strong>
-                  — Interactive node diagram for on-grid, off-grid, bidirectional net metering, and battery
-                  storage.
-                </li>
-                <li>
-                  <strong>EPC Case Studies</strong>
-                  — Bhuttico 22 kWh, Himcapes Law College 55 kWh, and 5 MW Solar Park showcases.
-                </li>
+                <li>Interactive calculator for indicative system sizing, roof space, savings, payback and subsidy estimates.</li>
+                <li>Service pages for rooftop systems, commercial installations, solar water heating and EPC services.</li>
+                <li>Project showcases, product content and a prefilled WhatsApp feasibility enquiry. Calculator figures are estimates, not guaranteed results.</li>
               </ul>
             </details>
           </article>
           <article class="project-card proj-card" id="tryst" data-categories="campus">
             <div class="project-heading">
-              <span class="big-number" aria-hidden="true">05</span>
               <div class="grow">
-                <p class="case-status">Shipped &amp; Live</p>
+                <p class="case-status">Event website · 2026</p>
                 <h3>
                   <a href="https://trystkmv.com/" target="_blank" rel="noreferrer">Tryst ’26</a>
                 </h3>
               </div>
               <a href="https://trystkmv.com/" class="outline-link" rel="noreferrer" target="_blank">
-                Live Demo
+                View site
                 <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
               </a>
             </div>
             <div class="project-body">
               <div class="project-copy">
-                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">
-                  Campus Hub · Web Experience
-                </p>
-                <p class="mt-3 font-light text-ice/85 lg:text-lg">
-                  More than 1,000 Delhi University students could find the festival schedule, check competition
-                  rules and register for events in one place.
-                </p>
+                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">University festival · Interactive event experience</p>
+                <p class="mt-3 font-light text-ice/85 lg:text-lg">The digital hub for Keshav Mahavidyalaya’s TRYST festival on 28–29 April 2026, bringing festival information, performers, the programme, event registration resources and visual storytelling into a single responsive experience.</p>
                 <div class="my-5 flex flex-wrap gap-2">
                   <span class="skill">HTML5</span>
                   <span class="skill">CSS3</span>
                   <span class="skill">JavaScript</span>
-                  <span class="skill">Event Branding</span>
+                  <span class="skill">Event experience</span>
+                  <span class="skill">Responsive UI</span>
                 </div>
                 <div class="flex flex-wrap gap-x-5 gap-y-3 items-center">
                   <a
@@ -755,55 +697,11 @@
                 Project details
                 <svg class="icon" aria-hidden="true"><use href="#icon-Plus"></use></svg>
               </summary>
-              <h4>College Fest Hub — Blitz × KMV, Delhi University</h4>
+              <h4>TRYST 2026 — Keshav Mahavidyalaya, University of Delhi</h4>
               <ul class="proj-points">
-                <li>
-                  <strong>Rapid Solo Build</strong>
-                  — Designed and shipped the official annual fest platform solo in under 3 weeks for 1,000+
-                  students.
-                </li>
-                <li>
-                  <strong>Live Event Systems</strong>
-                  — Registration portals, dynamic timelines, rules repository, and branded visual identity.
-                </li>
-              </ul>
-            </details>
-          </article>
-          <article class="project-card proj-card" id="lovybee" data-categories="ecommerce">
-            <div class="project-heading">
-              <span class="big-number" aria-hidden="true">06</span>
-              <div class="grow">
-                <p class="case-status">Catalogue Preview · Client Project</p>
-                <h3><a href="https://aksh.is-a.dev/Lovybee/" target="_blank" rel="noreferrer">LovyBee</a></h3>
-              </div>
-              <a href="https://aksh.is-a.dev/Lovybee/" class="outline-link" rel="noreferrer" target="_blank">
-                Live Preview <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg>
-              </a>
-            </div>
-            <div class="project-body">
-              <div class="project-copy">
-                <p class="text-lg md:text-xl lg:text-2xl font-medium leading-tight">3D Creations · Beauty &amp; Lifestyle</p>
-                <p class="mt-3 font-light text-ice/85 lg:text-lg">A responsive product-led storefront with distinct collection themes, interactive galleries, category filters, and a wishlist. Commercial integrations are under development.</p>
-                <div class="my-5 flex flex-wrap gap-2">
-                  <span class="skill">Next.js</span><span class="skill">React</span><span class="skill">TypeScript</span><span class="skill">Tailwind CSS</span><span class="skill">Motion</span>
-                </div>
-                <div class="flex flex-wrap gap-x-5 gap-y-3 items-center">
-                  <a href="https://aksh.is-a.dev/Lovybee/" class="text-link domain-link" rel="noreferrer" target="_blank">aksh.is-a.dev/Lovybee <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
-                  <a href="https://github.com/akshhq/Lovybee" class="text-link" rel="noreferrer" target="_blank">Source Code <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
-                </div>
-              </div>
-              <button type="button" class="project-media" aria-haspopup="dialog" aria-label="Enlarge LovyBee screenshots">
-                <img width="1360" height="844" loading="lazy" src="./artwork/work/lovybee.jpg" alt="LovyBee homepage" />
-                <span><svg class="icon" aria-hidden="true"><use href="#icon-Maximize2"></use></svg></span>
-              </button>
-            </div>
-            <details class="case-notes">
-              <summary class="text-link">Project details <svg class="icon" aria-hidden="true"><use href="#icon-Plus"></use></svg></summary>
-              <h4>LovyBee - 3D Creations &amp; Beauty / Lifestyle</h4>
-              <ul class="proj-points">
-                <li>Two themed collection experiences with interactive discovery and searchable, filterable catalogues.</li>
-                <li>Product detail galleries, zoom, variant selection, wishlist and custom 3D-print enquiry.</li>
-                <li>Next.js static export; planned Shopify checkout, Razorpay and shipping integrations remain subject to testing.</li>
+                <li>Themed landing experience featuring the interactive gallery-inspired navigation and festival branding.</li>
+                <li>Two-day programme, artist information, event information and photo gallery.</li>
+                <li>Registration and contact pathways designed for the event; the 2026 festival has concluded.</li>
               </ul>
             </details>
           </article>
@@ -825,8 +723,8 @@
               <span class="skill">Data &amp; Automation Scripts</span>
             </div>
             <div class="flex items-center gap-5 flex-wrap">
-              <a href="#contact" class="outline-link" data-brief="Other website project">
-                Request more samples
+              <a href="#contact" class="outline-link" data-brief="Other project">
+                Discuss your project
                 <svg class="icon" aria-hidden="true"><use href="#icon-ArrowDown"></use></svg>
               </a>
               <a href="https://github.com/akshhq" target="_blank" rel="noreferrer" class="text-link">
@@ -837,6 +735,42 @@
           </div>
         </div>
       </section>
+      <section id="services" class="section-panel bg-white text-ink studio-support" aria-labelledby="services-title">
+        <div class="studio-section-inner">
+          <header class="studio-section-heading">
+            <p class="studio-eyebrow">Supporting services / 03</p>
+            <h2 id="services-title" class="title">More ways we can help.</h2>
+            <p>Start with the service you need today. We'll scope the right next step rather than sell you a bigger system than you need.</p>
+          </header>
+          <div class="support-grid">
+            <a class="support-card" href="#contact" data-brief="Business website"><span class="studio-eyebrow">01</span><h3>Website development</h3><p>Business sites, landing pages and thoughtful redesigns.</p><svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
+            <a class="support-card" href="#contact" data-brief="Product catalogue website"><span class="studio-eyebrow">02</span><h3>Product catalogues</h3><p>Structured product information, search and enquiry journeys.</p><svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
+            <a class="support-card" href="#contact" data-brief="Custom software &amp; API integration"><span class="studio-eyebrow">03</span><h3>Custom software</h3><p>Purpose-built applications, dashboards and API integrations.</p><svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
+            <a class="support-card" href="#contact" data-brief="Website refresh &amp; optimization"><span class="studio-eyebrow">04</span><h3>Performance &amp; SEO</h3><p>Technical discoverability, responsive UX and speed improvements.</p><svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
+            <a class="support-card" href="#contact" data-brief="Hosting &amp; maintenance"><span class="studio-eyebrow">05</span><h3>Hosting &amp; maintenance</h3><p>Scoped deployment, updates and support on approved hosting.</p><svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
+            <a class="support-card" href="#contact" data-brief="Technical consulting"><span class="studio-eyebrow">06</span><h3>Technical consulting</h3><p>Architecture, tool selection and practical implementation planning.</p><svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a>
+          </div>
+        </div>
+      </section>
+      <section id="process" class="section-panel bg-ink studio-process" aria-labelledby="process-title">
+        <div class="studio-section-inner">
+          <header class="studio-section-heading">
+            <p class="studio-eyebrow">How we work / 04</p>
+            <h2 class="title hero-heading" id="process-title">From idea to impact.</h2>
+            <p>Clear deliverables, tested functionality and transparent communication throughout the project.</p>
+          </header>
+          <ol class="process-list"><li><span class="process-number">01</span><div><h3>Discovery</h3><p>Understand your business, existing tools, audience and actual problem.</p></div></li><li><span class="process-number">02</span><div><h3>Scope &amp; quote</h3><p>Agree on the deliverables, integrations, dependencies and milestones.</p></div></li><li><span class="process-number">03</span><div><h3>Design &amp; develop</h3><p>Create the experience and implement the required functionality.</p></div></li><li><span class="process-number">04</span><div><h3>Test &amp; launch</h3><p>Review content and real workflows, verify integrations and prepare rollout.</p></div></li><li><span class="process-number">05</span><div><h3>Handover &amp; support</h3><p>Provide access and documentation, with ongoing support if agreed.</p></div></li></ol>
+        </div>
+      </section>
+      <section id="about" class="section-panel bg-white text-ink studio-about" aria-labelledby="about-title">
+        <div class="studio-section-inner studio-about-grid">
+          <div><p class="studio-eyebrow">About / 05</p><h2 id="about-title" class="title">Built with purpose.</h2></div>
+          <div><p class="studio-about-lead">AkshHQ is an independent technology studio founded by <a href="index.html">Aksh Kumar</a>.</p>
+          <p>We combine business-first design, practical software engineering and thoughtful automation to build systems that are useful, maintainable and secure by design. We scope what makes sense for each business, use proven tools where appropriate, and make our responsibilities clear.</p>
+          <div class="about-principles"><span>Business-first design</span><span>Reliable engineering</span><span>Clear deliverables</span></div>
+          <a href="index.html" class="solution-link">Meet the founder <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"></use></svg></a></div>
+        </div>
+      </section>
       <section
         class="content-width border-t border-ice/20 pt-20 sm:pt-28 pb-14"
         id="contact"
@@ -845,7 +779,7 @@
         <h2 id="studio-contact-title" class="title hero-heading mb-14 md:mb-20">Start a project</h2>
         <div class="columns-pair">
           <div>
-            <h3 class="text-3xl font-medium">Tell me what you need.</h3>
+            <h3 class="text-3xl font-medium">Tell us what you want to improve.</h3>
             <p class="copy my-6">
               Share your business name, your current website if you have one, and what you’d like to improve.
             </p>
@@ -879,42 +813,42 @@
               </a>
             </div>
           </div>
-          <div class="brief-form">
-            <label class="field" for="brief-type">
-              Project type
-              <select class="pick" id="brief-type">
+          <form class="brief-form" id="brief-form" method="post" data-endpoint="https://script.google.com/macros/s/AKfycbyeXSr0m22RLxhTQ9S3f39UukRMaZLcK9miywrlrJD_Pxf60wWLRzM1a6CLff4jlqM/exec">
+            <label class="field" for="brief-type">What do you need?
+              <select class="pick" id="brief-type" name="service">
+                <option value="E-commerce Solutions">E-commerce Solutions</option>
+                <option value="Business Automation &amp; Software">Business Automation &amp; Software</option>
                 <option value="Product catalogue website">Product catalogue website</option>
                 <option value="Business website">Business website</option>
-                <option value="Storefront">Storefront</option>
-                <option value="Website refresh">Website refresh</option>
-                <option value="Other website project">Something else</option>
+                <option value="Website refresh &amp; optimization">Website refresh &amp; optimization</option>
+                <option value="Custom software &amp; API integration">Custom software &amp; API integration</option>
+                <option value="Hosting &amp; maintenance">Hosting &amp; maintenance</option>
+                <option value="Technical consulting">Technical consulting</option>
+                <option value="Other project">Other project</option>
               </select>
             </label>
-            <label class="field" for="brief-notes">
-              Quick notes (optional)
-              <textarea
-                class="input-area"
-                id="brief-notes"
-                placeholder="e.g. Replace our PDF with a searchable catalogue of 25 products"
-              ></textarea>
-            </label>
-            <p class="font-light text-ice/80 mb-5">Review your draft in WhatsApp or email before sending it.</p>
-            <div class="brief-actions">
-              <button class="contact-btn" type="button" id="brief-whatsapp">
-                <svg class="icon" aria-hidden="true"><use href="#icon-MessageCircle"></use></svg>
-                WhatsApp draft
-              </button>
-              <button class="outline-link" type="button" id="brief-email">
-                <svg class="icon" aria-hidden="true"><use href="#icon-Mail"></use></svg>
-                Email draft
-              </button>
-              <button class="text-link" type="button" id="brief-copy">
-                <svg class="icon" aria-hidden="true"><use href="#icon-Copy"></use></svg>
-                Copy brief
-              </button>
+            <div class="brief-row">
+              <label class="field" for="brief-business">Business name <span aria-hidden="true">*</span><input id="brief-business" name="business" type="text" maxlength="120" required autocomplete="organization" placeholder="Your business"></label>
+              <label class="field" for="brief-website">Current website (optional)<input id="brief-website" name="website" type="url" maxlength="250" placeholder="https://example.com" autocomplete="url"></label>
             </div>
-            <p id="brief-status" role="status" class="mt-3 min-h-6 text-sm"></p>
-          </div>
+            <label class="field" for="brief-email-address">Your reply email <span aria-hidden="true">*</span><input id="brief-email-address" name="email" type="email" maxlength="254" autocomplete="email" required placeholder="you@example.com"></label>
+            <label class="field" for="brief-notes">Business objective <span aria-hidden="true">*</span><textarea class="input-area" id="brief-notes" name="objective" required minlength="5" maxlength="1200" placeholder="What are you looking to achieve?"></textarea></label>
+            <label class="field" for="brief-features"><span id="brief-features-label">Products and selling requirements</span> (optional)<textarea id="brief-features" name="requirements" maxlength="1000" placeholder="Catalogue size, checkout, inventory or fulfilment"></textarea></label>
+            <div class="brief-row">
+              <label class="field" for="brief-timeline">Preferred timeline<select id="brief-timeline" name="timeline"><option value="">Not decided</option><option>Within 2 weeks</option><option>Within a month</option><option>1–3 months</option><option>Flexible</option></select></label>
+              <label class="field" for="brief-budget">Budget (optional)<select id="brief-budget" name="budget"><option value="">Not decided</option><option>Under ₹10,000</option><option>₹10,000–₹25,000</option><option>₹25,000–₹50,000</option><option>Above ₹50,000</option><option>Discuss after scoping</option></select></label>
+            </div>
+            <div class="brief-honeypot" aria-hidden="true"><label for="brief-company-url">Leave this field empty</label><input id="brief-company-url" name="company_url" type="text" tabindex="-1" autocomplete="off"></div>
+            <label id="brief-consent-label" class="brief-consent" hidden><input type="checkbox" id="brief-consent" name="consent" value="1"> I agree to AkshHQ using the details I provide to respond to this enquiry. Please don't include passwords, payment details or confidential files.</label>
+            <p id="brief-disclaimer" class="brief-disclaimer">Prepare a draft to review and send yourself in WhatsApp or email. No data is submitted to this website.</p>
+            <div class="brief-actions">
+              <button class="contact-btn" type="submit" id="brief-submit" disabled hidden><svg class="icon" aria-hidden="true"><use href="#icon-Mail"></use></svg> Send enquiry</button>
+              <button class="contact-btn" type="button" id="brief-whatsapp"><svg class="icon" aria-hidden="true"><use href="#icon-MessageCircle"></use></svg> WhatsApp draft</button>
+              <button class="outline-link" type="button" id="brief-email"><svg class="icon" aria-hidden="true"><use href="#icon-Mail"></use></svg> Email draft</button>
+              <button class="text-link" type="button" id="brief-copy"><svg class="icon" aria-hidden="true"><use href="#icon-Copy"></use></svg> Copy brief</button>
+            </div>
+            <p id="brief-status" role="status" aria-live="polite" class="mt-3 min-h-6 text-sm"></p>
+          </form>
         </div>
       </section>
     </main>
@@ -925,7 +859,8 @@
         © 2026 AkshHQ · Founded by
         <a class="hover:underline" href="index.html">Aksh Kumar</a>
       </span>
-      <span>Independent web studio</span>
+      <span>Digital commerce &amp; business automation</span>
+      <div class="studio-footer-social"><a href="https://www.linkedin.com/company/akshhq/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/akshhqstudio/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://github.com/akshhq" target="_blank" rel="noopener noreferrer">GitHub</a></div>
       <a href="#hero" class="text-link">
         Back to top
         <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUp"></use></svg>
@@ -959,5 +894,6 @@
     </dialog>
     <script src="./scripts/shared.js" defer></script>
     <script src="./scripts/studio.js" defer></script>
+    <script src="./scripts/studio-enquiry.js" defer></script>
   </body>
 </html>

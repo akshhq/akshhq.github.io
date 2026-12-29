@@ -138,22 +138,22 @@ if (filterChips.length && projectCards.length) {
 
 // 5. Interactive Skill-to-Project Highlighting (index.html)
 const skillToProjectMap = {
-  'Full-Stack Development': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Maurice Appliances — Official Website', 'ResQNet'],
+  'Full-Stack Development': ['Himroots Wellness - Himalayan Food & Wellness Storefront', 'Maurice Appliances — Official Website', 'ResQNet'],
   'HTML5': ['Boat Link Medical Equipment Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
   'CSS3': ['Boat Link Medical Equipment Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
   'JavaScript': ['Boat Link Medical Equipment Website', 'College Fest Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
-  'React': ['Himroots — High-Himalayan Sea Buckthorn Platform'],
-  'Node.js': ['Himroots — High-Himalayan Sea Buckthorn Platform'],
-  'REST APIs': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'ResQNet'],
+  'React': ['Himroots Wellness - Himalayan Food & Wellness Storefront'],
+  'Node.js': ['Himroots Wellness - Himalayan Food & Wellness Storefront'],
+  'REST APIs': ['Himroots Wellness - Himalayan Food & Wellness Storefront', 'ResQNet'],
   'Python': ['ActivityProfiler-Desktop', 'ResQNet'],
   'SQL': ['ActivityProfiler-Desktop'],
   'MySQL': [],
   'Git': ['ActivityProfiler-Desktop', 'ResQNet', 'College Fest Website'],
   'GitHub': ['ActivityProfiler-Desktop', 'ResQNet', 'College Fest Website'],
-  'Responsive UI': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Boat Link Medical Equipment Website', 'College Fest Website', 'Maurice Appliances — Official Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
-  'Mobile-First': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Boat Link Medical Equipment Website', 'Maurice Appliances — Official Website'],
-  'SEO Basics': ['Boat Link Medical Equipment Website', 'Maurice Appliances — Official Website', 'Himroots — High-Himalayan Sea Buckthorn Platform'],
-  'Product UI': ['Himroots — High-Himalayan Sea Buckthorn Platform', 'Maurice Appliances — Official Website', 'Boat Link Medical Equipment Website'],
+  'Responsive UI': ['Himroots Wellness - Himalayan Food & Wellness Storefront', 'Boat Link Medical Equipment Website', 'College Fest Website', 'Maurice Appliances — Official Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
+  'Mobile-First': ['Himroots Wellness - Himalayan Food & Wellness Storefront', 'Boat Link Medical Equipment Website', 'Maurice Appliances — Official Website'],
+  'SEO Basics': ['Boat Link Medical Equipment Website', 'Maurice Appliances — Official Website', 'Himroots Wellness - Himalayan Food & Wellness Storefront'],
+  'Product UI': ['Himroots Wellness - Himalayan Food & Wellness Storefront', 'Maurice Appliances — Official Website', 'Boat Link Medical Equipment Website'],
   'Logo Design': ['Boat Link Medical Equipment Website']
 };
 
@@ -245,16 +245,44 @@ const briefStatus = document.getElementById('brief-status');
 
 if (briefType && briefNotes) {
   const buildBriefText = () => {
-    const scope = briefType.value;
-    const notes = briefNotes.value.trim();
-    return notes
-      ? `Hi Aksh, I'd like to discuss a ${scope} project with AkshHQ.\n\nProject details:\n${notes}`
-      : `Hi Aksh, I'd like to discuss a ${scope} project with AkshHQ.`;
+    const business = document.getElementById('brief-business');
+    const website = document.getElementById('brief-website');
+    const email = document.getElementById('brief-email-address');
+    const features = document.getElementById('brief-features');
+    const timeline = document.getElementById('brief-timeline');
+    const budget = document.getElementById('brief-budget');
+    if (business) business.setCustomValidity(business.value.trim() ? '' : 'Please enter your business name.');
+    briefNotes.setCustomValidity(briefNotes.value.trim().length >= 5 ? '' : 'Please describe your project objective.');
+    if (website) {
+      let valid = true;
+      if (website.value.trim()) {
+        try { const url = new URL(website.value.trim()); valid = ['https:', 'http:'].includes(url.protocol) && !url.username && !url.password; }
+        catch { valid = false; }
+      }
+      website.setCustomValidity(valid ? '' : 'Please enter a valid http or https website URL.');
+    }
+    for (const field of [business, website, email, briefNotes, features, timeline, budget].filter(Boolean)) {
+      if (!field.reportValidity()) return null;
+    }
+    const lines = [
+      "Hi Aksh, I'd like to discuss a project with AkshHQ.",
+      "", "Solution: " + briefType.value,
+      business?.value.trim() && "Business: " + business.value.trim(),
+      website?.value.trim() && "Website: " + website.value.trim(),
+      email?.value.trim() && "Reply email: " + email.value.trim(),
+      "Objective: " + briefNotes.value.trim(),
+      features?.value.trim() && "Requirements: " + features.value.trim(),
+      timeline?.value && "Timeline: " + timeline.value,
+      budget?.value && "Budget: " + budget.value
+    ];
+    return lines.filter(line => line !== undefined && line !== false && line !== null && line !== "").join("\n");
   };
 
   if (briefWhatsapp) {
     briefWhatsapp.addEventListener('click', () => {
-      const msg = encodeURIComponent(buildBriefText());
+      const text = buildBriefText();
+      if (text === null) return;
+      const msg = encodeURIComponent(text);
       window.open(`https://wa.me/919811252080?text=${msg}`, '_blank', 'noopener,noreferrer');
     });
   }
@@ -262,7 +290,9 @@ if (briefType && briefNotes) {
   if (briefEmail) {
     briefEmail.addEventListener('click', () => {
       const subject = encodeURIComponent(`AkshHQ Inquiry — ${briefType.value}`);
-      const body = encodeURIComponent(buildBriefText());
+      const text = buildBriefText();
+      if (text === null) return;
+      const body = encodeURIComponent(text);
       window.location.href = `mailto:akshkworks@gmail.com?subject=${subject}&body=${body}`;
     });
   }
@@ -270,6 +300,7 @@ if (briefType && briefNotes) {
   if (briefCopy) {
     briefCopy.addEventListener('click', async () => {
       const text = buildBriefText();
+      if (text === null) return;
       try {
         await navigator.clipboard.writeText(text);
         if (briefStatus) briefStatus.textContent = 'Brief copied to clipboard.';
