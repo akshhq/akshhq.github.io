@@ -47,6 +47,8 @@ Edit the biography, skills, experience, education, projects and contact details 
 
 Edit the services and case studies in [akshhq.html](akshhq.html). Keep the project IDs stable because the homepage links directly to them. The studio shares the portfolio stylesheet and screenshots. [styles/studio.css](styles/studio.css) styles the showcase and brief form, and [scripts/studio.js](scripts/studio.js) adds swiping, keyboard navigation and screenshot previews. Shared interactions live in [scripts/shared.js](scripts/shared.js). Run `npm run build` after changing Tailwind classes in the HTML.
 
+See the [studio implementation checklist](docs/AKSHHQ-SITE-TODO.md) for release and maintenance steps.
+
 ---
 
 ## 🛠 Tech Stack
@@ -71,25 +73,16 @@ Edit the services and case studies in [akshhq.html](akshhq.html). Keep the proje
 
 > Projects under **AkshHQ** — my independent freelance practice · See complete project showcase at **[aksh.is-a.dev/akshhq](https://aksh.is-a.dev/akshhq.html)**
 
-### 🌿 Himroots Wellness — High-Himalayan Sea Buckthorn Platform *(Under Development)*
-[![Preview](https://img.shields.io/badge/Live_Preview-aksh.is--a.dev%2FHimRoots-000000?style=flat-square&logo=github&logoColor=white)](https://aksh.is-a.dev/HimRoots/)
-[![Instagram](https://img.shields.io/badge/Instagram-@himroots.wellness-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/himroots.wellness/)
-![Status](https://img.shields.io/badge/Status-Under_Development-orange?style=flat-square)
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite_8-646CFF?style=flat-square&logo=vite&logoColor=FFD62E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=3395FF)
+### Himroots Wellness - Himalayan Food & Wellness Storefront *(In development)*
 
-Luxury, high-performance D2C e-commerce platform and botanical archive built for **Himroots Wellness**, celebrating wild-foraged Himalayan Sea Buckthorn (*Hippophae rhamnoides*) formulations.
+[View site](https://him-roots.vercel.app/) · [Instagram](https://www.instagram.com/himroots.wellness/) · [Project Reference](data/himroots_README.md)
 
-- 🌿 **Botanical Monograph Archive:** Dedicated 7-chapter illustrated research monograph (`/about-sea-buckthorn`) detailing high-altitude adaptations (12,000+ ft), ancient pegasus & historical lore, and Omega-7 bioactives.
-- ⚡ **Client-Side SPA Architecture:** React 19, TypeScript, Vite 8, React Router v7, and Tailwind CSS v4 design tokens.
-- 🎯 **Coordinated Brand Presence:** Single dynamic logo presentation using `IntersectionObserver` and Zustand to transition between hero emblem and sticky navbar without duplicate displays.
-- 🛒 **Persistent Commerce Flow:** Zustand cart with browser localStorage persistence, slide-over preview, checkout validation, and Indian postal pincode verification.
-- 🔒 **Secure Node.js + Express Backend:** Server-side price recalculation, Supabase PostgreSQL order persistence, PL/pgSQL order number generator (`HM-YYYYMMDD-XXXX`), and HMAC-SHA256 Razorpay payment verification.
+A responsive black-and-gold D2C storefront for Himalayan food and wellness products, including regional and curated collections, search and filtering, product galleries and pack selection.
+
+- React/TSX, TypeScript, CSS and esbuild static HTML generation.
+- Product-led homepage, responsive navigation, carousel, filters and collection layouts.
+- Private local Node.js/SQLite and PHP/MySQL account, cart, wishlist and checkout prototypes; no live payments or fulfilment.
+- Public catalogue review is separate from the private commerce implementation.
 
 ---
 
@@ -136,11 +129,14 @@ Multi-page corporate & clean-tech engineering web portal for a Himachal Pradesh-
 
 ---
 
-### LovyBee - 3D Creations & Beauty / Lifestyle *(Catalogue Preview)*
+### LovyBee - Skin care & Beauty and Lifestyle *(In development)*
 
-[Website Preview](https://aksh.is-a.dev/Lovybee/) · [Source Code](https://github.com/akshhq/Lovybee) · [Project Reference](data/lovybee_README.md)
+[View site](https://lovybee.vercel.app/) · [Source Code](https://github.com/akshhq/Lovybee) · [Project Reference](data/lovybee_README.md)
 
-Custom responsive Next.js storefront with two themed collections, interactive product discovery, image galleries and a browser-local wishlist. Shopify, Razorpay and shipping integration are in development.
+Custom responsive Next.js, React, TypeScript, Tailwind CSS and Motion storefront for skincare, beauty and lifestyle products. Two themed collections, interactive discovery, product galleries, variant selection, wishlist and cart interfaces.
+
+- Static export, automated release verification and GitHub-connected Vercel review hosting.
+- Gated WooCommerce adapter; live catalogue, hosted checkout/account, Razorpay and ShipKia integration await merchant setup and acceptance testing.
 
 ---
 
