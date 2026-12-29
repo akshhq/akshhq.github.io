@@ -103,7 +103,7 @@ const clients = [
   ['Himroots Wellness', projects.find((project) => project.id === 'himroots')!.url],
   ['Maurice Appliances', 'https://mauriceappliances.in/'],
   ['Boat Link', projects.find((project) => project.id === 'boatlink')!.url],
-  ['LovyBee', 'https://aksh.is-a.dev/Lovybee/'],
+  ['LovyBee', projects.find((project) => project.id === 'lovybee')!.url],
   ['Maurice Solar', 'https://mauricesolar.com/'],
 ]
 
