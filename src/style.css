@@ -535,6 +535,8 @@ dialog .channel {
   }
   .studio-item .text-link {
     font-size: 0.73rem;
+    white-space: nowrap;
+    flex-shrink: 0;
   }
   .studio-item h3 {
     line-height: 1.15;

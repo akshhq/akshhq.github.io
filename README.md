@@ -9,7 +9,7 @@
 
 **B.Sc. Computer Science · Keshav Mahavidyalaya, University of Delhi**
 
-*Frontend & Web Developer · Freelancer under AkshHQ · Data Analytics Enthusiast*
+*Frontend & Web Developer · Founder of AkshHQ · Data Analytics Enthusiast*
 
 ---
 
@@ -71,7 +71,7 @@ See the [studio implementation checklist](docs/AKSHHQ-SITE-TODO.md) for release 
 
 ## 💼 Selected Projects (AkshHQ)
 
-> Projects under **AkshHQ** — my independent freelance practice · See complete project showcase at **[aksh.is-a.dev/akshhq](https://aksh.is-a.dev/akshhq.html)**
+[AkshHQ Studio](https://aksh.is-a.dev/akshhq.html) is my independent technology studio for e-commerce, business automation and custom software.
 
 ### Himroots Wellness - Himalayan Food & Wellness Storefront *(In development)*
 
@@ -92,25 +92,15 @@ A responsive black-and-gold D2C storefront for Himalayan food and wellness produ
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-B2B digital product catalogue built from scratch in 5 days for a **UAE medical equipment trading firm** (120+ products across 15 divisions).
-- Instant client-side division filters and text search without page reloads.
-- Interactive modal specifications with direct WhatsApp RFQ (Request For Quote) buttons.
-- Delivered end-to-end: brand identity, logo design, on-page SEO, domain DNS, and cloud deployment.
+A catalogue of 100+ products for a Dubai medical equipment distributor. Buyers can filter specialist categories, search specifications and request information by phone, email or WhatsApp.
 
 ---
 
-### 🏠 Maurice Appliances — Official Website
-[![Live](https://img.shields.io/badge/Live-aksh.is--a.dev%2FMaurice--Appliances-FFB400?style=flat-square&logo=apache&logoColor=black)](https://aksh.is-a.dev/Maurice-Appliances/)
-![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&logo=php&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+### 🏠 Maurice Appliances — Product catalogue and brand website
 
-Full marketing + B2C product catalogue site for a **BIS/ISO-certified Indian home-appliance brand** (108 products, 11 categories).
+[View site](https://mauriceappliances.in/) · [Case study](https://aksh.is-a.dev/akshhq.html#maurice)
 
-- ⚙️ Server-side rendered PHP 8 — no SQL database; products served from a versioned JSON flat-file
-- ✨ GSAP animations, Lenis smooth-scroll, SplitType, Lottie, and Schema.org JSON-LD SEO on every page
-- 📦 PWA-enabled with Web App Manifest + Service Worker
-- 🔗 Dealer portal, WhatsApp Business API, contact/career/newsletter forms, and multi-gateway payment scaffolding (Razorpay, Stripe, PayPal)
+The catalogue covers 132 appliances across 11 categories. Customers and dealers can filter by price, power and capacity, compare specifications and find dealership, warranty and support information. Built with HTML5, CSS3 and JavaScript and deployed on Netlify.
 
 ---
 
@@ -120,23 +110,18 @@ Full marketing + B2C product catalogue site for a **BIS/ISO-certified Indian hom
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-Multi-page corporate & clean-tech engineering web portal for a Himachal Pradesh-based solar energy company (2,000+ rooftop solar water heater installations, 355+ on-grid solar systems, national vendor under PM Surya Ghar Muft Bijli Yojana).
-
-- ⚡ **Interactive Solar Savings Calculator:** Custom calculation engine estimating recommended solar capacity (kW), annual & 25-year financial savings, required roof area, and CO₂ offset with direct WhatsApp quote dispatch
-- 🔄 **Interactive System Visualizer:** Dynamic node-flow visualization demonstrating on-grid vs. off-grid solar energy distribution and net metering
-- 📐 **Full EPC & Product Suite:** Dedicated sections for turnkey EPC workflows, technical specifications for panels/inverters/water heaters/streetlights, and project case studies (Bhuttico 22 kWh, Himcapes Law College 55 kWh, 5 MW Solar Park)
-- 📱 **Clean-Tech UX:** Tabbed product filtering, responsive image lightbox, animated viewport metrics, and accessibility-first reduced-motion support
+Visitors can explore solar products, installation projects and EPC services. The calculator estimates system size, roof space, savings, payback and subsidies. Customers can send a prefilled WhatsApp enquiry to discuss feasibility.
 
 ---
 
-### LovyBee - Skin care & Beauty and Lifestyle *(In development)*
+### LovyBee — Beauty and lifestyle storefront *(In development)*
 
 [View site](https://lovybee.vercel.app/) · [Source Code](https://github.com/akshhq/Lovybee) · [Project Reference](data/lovybee_README.md)
 
 Custom responsive Next.js, React, TypeScript, Tailwind CSS and Motion storefront for skincare, beauty and lifestyle products. Two themed collections, interactive discovery, product galleries, variant selection, wishlist and cart interfaces.
 
 - Static export, automated release verification and GitHub-connected Vercel review hosting.
-- Gated WooCommerce adapter; live catalogue, hosted checkout/account, Razorpay and ShipKia integration await merchant setup and acceptance testing.
+- Customers can save a cart and wishlist, review the checkout flow and request custom 3D prints. WooCommerce activation, live payments and fulfilment are pending.
 
 ---
 
@@ -168,8 +153,7 @@ Privacy-first Windows desktop app tracking application & browser usage locally �
 [![Source](https://img.shields.io/badge/GitHub-tryst-181717?style=flat-square&logo=github)](https://github.com/akshhq/tryst)
 [![Live](https://img.shields.io/badge/Live-trystkmv.com-FFB400?style=flat-square)](https://trystkmv.com/)
 
-Official annual fest hub for Keshav Mahavidyalaya — designed and shipped solo in under 3 weeks.
-- Live registration portals, scheduling updates, and official event branding
+The TRYST website brought together the programme, artist information, registration resources and photo gallery for Keshav Mahavidyalaya’s festival on 28–29 April 2026. The event has concluded.
 
 ---
 
@@ -192,7 +176,7 @@ Official annual fest hub for Keshav Mahavidyalaya — designed and shipped solo 
 | Jan 2025 — Present | **President** | Blitz · Keshav Mahavidyalaya |
 | June 2026 — Dec 2026 | **Campus Mantri** (Official Campus Representative) | GeeksforGeeks × KMV, University of Delhi |
 | June 2026 — July 2026 | **Full Stack Development Intern** | Decode Labs (Govt-registered) |
-| May 2026 — Present | **Freelance Web Developer** | AkshHQ (Independent) |
+| Apr 2026 — Present | **Founder & Web Developer** | [AkshHQ Studio](https://aksh.is-a.dev/akshhq.html) |
 | 2025 — 2026 | Social Media Sub-Head & Ground Volunteer | Voice of Youth, Delhi — NGO |
 | 2024 — 2026 | Joint Secretary & Field Volunteer | Project Sukh — NPO (Feed the Unfed) |
 | 2024 — 2026 | Treasurer | National Service Scheme (NSS) · KMV |

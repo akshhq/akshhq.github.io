@@ -2,6 +2,8 @@
 
 The 52 WebP frames in [artwork/face](../artwork/face/) come from the supplied portrait and whole-head animation sheets produced with the built-in image generation tool. The original attachment supplies the resting frame. The two intermediate gaze and eyelid sheets used the main gaze grid as the edit source. The remaining edits used the original portrait.
 
+The avatar opens on the forward-facing resting frame. Cursor position and scrolling do not steer its gaze. The scripted idle animations still use directional frames. The loader skips the four unused downward directions.
+
 Each selected grid cell is exported as a single square texture. The renderer uses the same UV coordinates across the set and limits transitions to 70 ms. Changing a frame only requires replacing its WebP file at the same scale. The eyes are near (0.40, 0.45) and (0.58, 0.43) in normalized image coordinates.
 
 ## Generation prompts

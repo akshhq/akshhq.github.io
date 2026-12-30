@@ -136,25 +136,29 @@ if (filterChips.length && projectCards.length) {
   });
 }
 
-// 5. Interactive Skill-to-Project Highlighting (index.html)
+// 5. Interactive skill-to-project highlighting on developer.html
+const himrootsTitle = 'Himroots Wellness - Himalayan Food & Wellness Storefront';
+const boatLinkTitle = 'Boat Link Medical Equipment Website';
+const lovyBeeTitle = 'LovyBee — Beauty and lifestyle storefront';
+const studioTitles = [himrootsTitle, boatLinkTitle, lovyBeeTitle];
 const skillToProjectMap = {
-  'Full-Stack Development': ['Himroots Wellness - Himalayan Food & Wellness Storefront', 'Maurice Appliances — Official Website', 'ResQNet'],
-  'HTML5': ['Boat Link Medical Equipment Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
-  'CSS3': ['Boat Link Medical Equipment Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
-  'JavaScript': ['Boat Link Medical Equipment Website', 'College Fest Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
-  'React': ['Himroots Wellness - Himalayan Food & Wellness Storefront'],
-  'Node.js': ['Himroots Wellness - Himalayan Food & Wellness Storefront'],
-  'REST APIs': ['Himroots Wellness - Himalayan Food & Wellness Storefront', 'ResQNet'],
+  'Full-Stack Development': [himrootsTitle, 'ResQNet'],
+  'HTML5': [boatLinkTitle, lovyBeeTitle],
+  'CSS3': [boatLinkTitle, lovyBeeTitle],
+  'JavaScript': [boatLinkTitle, lovyBeeTitle],
+  'React': [himrootsTitle, lovyBeeTitle],
+  'Node.js': [himrootsTitle],
+  'REST APIs': [himrootsTitle, 'ResQNet'],
   'Python': ['ActivityProfiler-Desktop', 'ResQNet'],
   'SQL': ['ActivityProfiler-Desktop'],
-  'MySQL': [],
-  'Git': ['ActivityProfiler-Desktop', 'ResQNet', 'College Fest Website'],
-  'GitHub': ['ActivityProfiler-Desktop', 'ResQNet', 'College Fest Website'],
-  'Responsive UI': ['Himroots Wellness - Himalayan Food & Wellness Storefront', 'Boat Link Medical Equipment Website', 'College Fest Website', 'Maurice Appliances — Official Website', 'Maurice Solar — Clean-Tech Energy Solutions'],
-  'Mobile-First': ['Himroots Wellness - Himalayan Food & Wellness Storefront', 'Boat Link Medical Equipment Website', 'Maurice Appliances — Official Website'],
-  'SEO Basics': ['Boat Link Medical Equipment Website', 'Maurice Appliances — Official Website', 'Himroots Wellness - Himalayan Food & Wellness Storefront'],
-  'Product UI': ['Himroots Wellness - Himalayan Food & Wellness Storefront', 'Maurice Appliances — Official Website', 'Boat Link Medical Equipment Website'],
-  'Logo Design': ['Boat Link Medical Equipment Website']
+  'MySQL': [himrootsTitle],
+  'Git': ['ActivityProfiler-Desktop', 'ResQNet', lovyBeeTitle],
+  'GitHub': ['ActivityProfiler-Desktop', 'ResQNet', lovyBeeTitle],
+  'Responsive UI': studioTitles,
+  'Mobile-First': studioTitles,
+  'SEO Basics': studioTitles,
+  'Product UI': studioTitles,
+  'Logo Design': [boatLinkTitle]
 };
 
 const skillTags = document.querySelectorAll('.skill-tag');

@@ -4,7 +4,7 @@ import { ArrowUpRight } from 'lucide-react'
 import { studio } from './profile'
 import { FadeIn } from './Motion'
 
-const names = ['himroots', 'lovybee', 'tryst', 'maurice', 'mauricesolar', 'boatlink']
+const names = studio.map(({ id }) => id)
 const details = ['boatlink', 'himroots', 'lovybee', 'mauricesolar', 'tryst', 'maurice']
 
 export function MarqueeSection() {
@@ -42,11 +42,11 @@ export function MarqueeSection() {
             Studio
           </FadeIn>
           <p className="copy mt-7">
-            I build business websites, searchable product catalogues and storefronts. At AkshHQ, I help
-            clients launch their first site or make an existing one easier to use.
+            At AkshHQ, I build online stores and software that helps businesses manage orders, follow up
+            on enquiries and automate reporting.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-5">
-            <a className="outline-link" href="akshhq.html">
+            <a className="outline-link" href="akshhq.html#projects">
               See studio work
             </a>
             <a className="text-link" href="akshhq.html#contact">

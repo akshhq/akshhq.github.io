@@ -18,7 +18,7 @@ export function Portrait() {
       >
         <img
           id="faceFallback"
-          src="./artwork/face/closed.webp"
+          src="./artwork/face/rest.webp"
           alt="Interactive portrait of Aksh Kumar"
           draggable={false}
           width="1024"

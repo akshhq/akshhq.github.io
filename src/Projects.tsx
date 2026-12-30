@@ -84,7 +84,7 @@ function ProjectCard({ project, index, total, progress, open }: CardProps) {
             </p>
             <h3 className="text-[clamp(1.9rem,4.2vw,4.75rem)] font-medium uppercase leading-none">
               <a href={project.url} target="_blank" rel="noreferrer">
-                {project.name}
+                {project.id === 'activityprofiler' ? <>Activity<wbr />Profiler</> : project.name}
               </a>
             </h3>
           </div>

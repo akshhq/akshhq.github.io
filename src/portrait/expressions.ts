@@ -1,4 +1,8 @@
-export const directions = [
+export const colors = ['pink', 'blue', 'blonde'] as const
+export const frames = [
+  'rest',
+  'closed',
+  'half',
   'right',
   'ene',
   'upright',
@@ -9,19 +13,8 @@ export const directions = [
   'wnw',
   'left',
   'wsw',
-  'downleft',
-  'ssw',
-  'down',
-  'sse',
   'downright',
   'ese',
-] as const
-export const colors = ['pink', 'blue', 'blonde'] as const
-export const frames = [
-  'closed',
-  'half',
-  'rest',
-  ...directions,
   'winkl',
   'winkr',
   'cross',
@@ -64,11 +57,6 @@ type Extras = {
   grip?: boolean
 }
 export type Step = [Face, number, number, Extras?]
-export function gaze(dx: number, dy: number): Face {
-  if (Math.hypot(dx, dy) < 0.13) return 'rest'
-  const sector = Math.round((Math.atan2(-dy, dx) * 8) / Math.PI)
-  return directions[(sector + 16) % 16]
-}
 
 export function zoneAt(x: number, y: number) {
   // The portrait tilts upwards to the viewer's right.
@@ -85,7 +73,6 @@ export type Zone = ReturnType<typeof zoneAt>
 export const hover: Partial<Record<Zone, Face>> = {
   eyeL: 'winkl',
   eyeR: 'winkr',
-  nose: 'cross',
   mouth: 'grin',
 }
 export const tap = {
@@ -113,9 +100,6 @@ export const rotation = [
   'sad',
 ] as const
 
-function hop(x: number, y: number, ms: number): Step {
-  return [gaze(x - 0.5, y - 0.44), 40, ms, { fly: [x, y] }]
-}
 function grip(x: number, y: number, ms: number, face: Face, hold: boolean): Step {
   return [face, 70, ms, { hand: [x, y], grip: hold }]
 }
@@ -195,11 +179,11 @@ export const acts: Record<(typeof rotation)[number], Step[]> = {
     ['rest', 70, 200],
   ],
   fly: [
-    hop(0.92, 0.2, 620),
-    hop(0.1, 0.32, 680),
-    hop(0.9, 0.66, 640),
-    hop(0.16, 0.62, 600),
-    hop(0.5, 0.52, 520),
+    ['ene', 40, 620, { fly: [0.92, 0.2] }],
+    ['wnw', 40, 680, { fly: [0.1, 0.32] }],
+    ['ese', 40, 640, { fly: [0.9, 0.66] }],
+    ['wsw', 40, 600, { fly: [0.16, 0.62] }],
+    ['rest', 40, 520, { fly: [0.5, 0.52] }],
     ['cross', 70, 950, { fly: [0.5, 0.52], jolt: [0.5, 0.52, 0, 0.28, 0.05] }],
     ['up', 70, 340, { fly: [0.5, 0.3] }],
     ['deadpan', 70, 480, { fly: [0.5, 0.52] }],

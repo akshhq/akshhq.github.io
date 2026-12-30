@@ -173,7 +173,7 @@ export function Footer() {
         </a>
       </span>
       <a href="akshhq.html" className="hover:underline">
-        Independent practice at AkshHQ Studio
+        AkshHQ Studio · E-commerce &amp; business automation
       </a>
       <a href="#hero" className="text-link">
         Back to top <ArrowUp size={16} />

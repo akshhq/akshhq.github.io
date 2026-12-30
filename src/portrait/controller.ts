@@ -2,7 +2,6 @@ import {
   acts,
   colors,
   frames,
-  gaze,
   hover,
   rotation,
   tap,
@@ -35,9 +34,7 @@ export function startPortrait(wrap: HTMLElement, reduced: boolean) {
   let previous = performance.now(),
     idleAt = previous + idleDelay(),
     nextAct = 0
-  let awakeAt = 0,
-    blinkAt = Infinity,
-    scrollingUntil = 0
+  let blinkAt = previous + blinkDelay()
   let u = 0.5,
     v = 0.44,
     last: Point | null = null
@@ -54,8 +51,8 @@ export function startPortrait(wrap: HTMLElement, reduced: boolean) {
     leanY = 0,
     velocityX = 0,
     velocityY = 0
-  let current: Face = 'closed',
-    old: Face = 'closed',
+  let current: Face = 'rest',
+    old: Face = 'rest',
     changed = 0,
     duration = 1
   let sequence: Step[] | null = null,
@@ -135,10 +132,6 @@ export function startPortrait(wrap: HTMLElement, reduced: boolean) {
   function wake() {
     const now = performance.now()
     if (idle) stop()
-    if (!awakeAt) {
-      awakeAt = now
-      blinkAt = now + blinkDelay()
-    }
     idleAt = now + idleDelay()
     return now
   }
@@ -165,7 +158,6 @@ export function startPortrait(wrap: HTMLElement, reduced: boolean) {
       sheet?.pull(u, v)
     } else {
       speed += Math.min(250, Math.hypot(dx, dy)) * 0.004
-      if (zone) sheet?.poke(u, v, dx * 0.00035, dy * 0.00035, 0.07)
     }
   }
   function press(e: PointerEvent) {
@@ -221,7 +213,7 @@ export function startPortrait(wrap: HTMLElement, reduced: boolean) {
   window.addEventListener(
     'scroll',
     () => {
-      scrollingUntil = wake() + 500
+      wake()
       zone = undefined
     },
     passive,
@@ -255,19 +247,16 @@ export function startPortrait(wrap: HTMLElement, reduced: boolean) {
   function expression(now: number): Face {
     if (sequence) return sequence[index][0]
     if (drag) return drag.length > 0.24 ? 'scared' : drag.length > 0.1 ? 'ouch' : 'shock'
-    if (now < scrollingUntil && hair < 0) return 'down'
     if (now < moodUntil) return mood
     if (shake > 0.55) return shake > 0.92 ? 'sick' : 'wind'
     if (pointer.matches && zone && now - zoneSince > 80 && hover[zone]) return hover[zone]!
     if (hair >= 0) return colors[hair]
-    if (!awakeAt) return reduced ? 'rest' : 'closed'
-    if (now - awakeAt < 110 && !reduced) return 'half'
     if (!reduced && now >= blinkAt) {
       const t = now - blinkAt
       if (t < 186) return t >= 62 && t < 124 ? 'closed' : 'half'
       blinkAt = now + blinkDelay()
     }
-    return gaze(u - 0.5, v - 0.44)
+    return 'rest'
   }
   function frame(now: number) {
     if (signal.aborted || !visible) return
@@ -297,11 +286,11 @@ export function startPortrait(wrap: HTMLElement, reduced: boolean) {
     if (!sheet) return
     const lean = step?.[3]?.lean
     const tx =
-      (drag ? Math.tanh((u - drag.u) * 4) * 0.04 : (u - 0.5) * 0.012) +
+      (drag ? Math.tanh((u - drag.u) * 4) * 0.04 : 0) +
       (lean?.[0] ?? 0) +
       Math.sin(now * 0.0009) * 0.0015
     const ty =
-      (drag ? Math.tanh((v - drag.v) * 4) * 0.04 : (v - 0.44) * 0.008) +
+      (drag ? Math.tanh((v - drag.v) * 4) * 0.04 : 0) +
       (lean?.[1] ?? 0) +
       Math.sin(now * 0.0013) * 0.0022
     velocityX += ((tx - leanX) * 70 - velocityX * 8) * dt
@@ -347,7 +336,7 @@ export function startPortrait(wrap: HTMLElement, reduced: boolean) {
     if (signal.aborted) return
     const base = pictures.get('rest') ?? pictures.get('closed')
     if (!base) return
-    if (!pictures.has('closed')) old = current = 'rest'
+    if (!pictures.has('rest')) old = current = 'closed'
     mask.drawImage(base, 0, 0, 128, 128)
     pixels = mask.getImageData(0, 0, 128, 128).data
     ready = true

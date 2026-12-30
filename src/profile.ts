@@ -1,7 +1,7 @@
 export const about = [
   "I'm currently pursuing a B.Sc. in Computer Science at Keshav Mahavidyalaya, University of Delhi (expected graduation 2028), while serving as President at BLITZ, The Computer Science Society, and Student Leader at Hackers Cult.",
   'Previously, I served for two years across student and social-impact organizations — as Joint Secretary at Project Sukh, Sub-Head of Social Media at Voice of Youth Delhi, and Treasurer at NSS, strengthening my skills in team coordination, communications, and financial accountability.',
-  'Beyond academics and leadership, I founded and run AkshHQ, building modern, user-focused websites, B2B catalogues, D2C storefronts, and full-stack software systems.',
+  'I founded AkshHQ, an independent technology studio. I build searchable product catalogues, online stores and custom software to automate business workflows.',
 ]
 
 export const skills = [
@@ -61,11 +61,11 @@ export const experience = [
     dates: 'Apr 2026 — Present',
     org: 'AkshHQ · Delhi, India',
     href: 'akshhq.html',
-    summary: 'I build and launch client platforms through AkshHQ.',
+    summary: 'I work with growing businesses on e-commerce, custom software and automation.',
     label: 'Roles & responsibilities',
     details: [
       'Founder (Apr 2026 — Present, Delhi) & Web Developer (Apr 2026 — Present, India) at AkshHQ.',
-      'Owning system architecture, UI/UX design, database schemas, Razorpay payment verification, automated fulfillment workflows, and deployment handover.',
+      'I scope projects, design interfaces and databases, connect business tools through APIs, and handle deployment and handover.',
     ],
   },
   {
@@ -224,14 +224,14 @@ export const education = [
 export const projects = [
   {
     id: 'himroots',
-    name: 'Himroots',
+    name: 'Himroots Wellness',
     title: 'Himroots Wellness - Himalayan Food & Wellness Storefront',
-    status: 'In development · Flagship',
+    status: 'Storefront in development',
     label: 'AkshHQ · Client Project',
     url: 'https://him-roots.vercel.app/',
     action: 'View site',
     metric: 'React + TypeScript · Regional discovery and product catalogue',
-    summary: 'A black-and-gold Himalayan food and wellness storefront, with regional collections, product galleries and responsive shopping interfaces.',
+    summary: 'Browse Himalayan food and wellness products by region, compare pack sizes and explore product galleries. Online ordering is still in development.',
     highlights: [
       'Product discovery - searchable catalogue, regional and curated collections, pack variants and product pages.',
       'Static-first frontend - React/TSX, CSS and esbuild-generated HTML; catalogue review hosted separately from private commerce services.',
@@ -242,14 +242,14 @@ export const projects = [
   },
   {
     id: 'boatlink',
-    name: 'Boat Link',
+    name: 'Boat Link Medical',
     title: 'Boat Link Medical Equipment Website',
     status: 'Live · UAE B2B',
     label: 'AkshHQ · Freelance',
     url: 'https://boatlinkmed.com/',
     action: 'Live Site',
-    metric: '120+ SKUs across 15 medical divisions · built in 5 days',
-    summary: 'Zero-reload B2B catalogue built from scratch for a UAE medical equipment trading firm.',
+    metric: '100+ medical products · Dubai, UAE',
+    summary: 'Healthcare buyers can search equipment specifications, browse specialist categories and contact the distributor by phone, email or WhatsApp.',
     highlights: [
       'Client-Side Filters — Instant division filtering and text search in JS without page reloads.',
       'Interactive RFQ Modals — Spec lightboxes with direct WhatsApp enquiry dispatch.',
@@ -306,18 +306,18 @@ export const projects = [
   {
     id: 'lovybee',
     name: 'LovyBee',
-    title: 'LovyBee - Skin care & Beauty and Lifestyle',
-    status: 'In development · E-Commerce',
+    title: 'LovyBee — Beauty and lifestyle storefront',
+    status: 'Storefront in development',
     label: 'AkshHQ · Client Project',
     url: 'https://lovybee.vercel.app/',
     source: 'https://github.com/akshhq/Lovybee',
     action: 'View site',
-    metric: 'Next.js + TypeScript · Static-first D2C storefront',
-    summary: 'Custom responsive storefront with soft blush/lilac beauty and warm bronze lifestyle collections, interactive discovery and product galleries.',
+    metric: 'Next.js + TypeScript · Beauty and lifestyle',
+    summary: 'Two searchable collections with product galleries, a saved cart, a wishlist and a checkout flow. Live payments and fulfilment are pending.',
     highlights: [
       'Two themed collections - responsive hero carousel, category galleries, search and filterable catalogue.',
-      'Product details and shopping UI - image galleries, variant selection, wishlist and cart interfaces; local checkout and account fixtures for testing.',
-      'Static export, GitHub CI and Vercel review hosting - a gated WooCommerce adapter is present; live catalogue, Razorpay, ShipKia and customer account integration remain pending.',
+      'Shoppers can compare variants, save items and request custom 3D prints.',
+      'Vercel hosts the pre-rendered catalogue. The WooCommerce connection and merchant activation are pending.',
     ],
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Motion', 'Vercel'],
     skills: ['React', 'HTML5', 'CSS3', 'JavaScript', 'Git', 'GitHub', 'Responsive UI', 'Mobile-First', 'SEO Basics', 'Product UI'],
@@ -326,28 +326,40 @@ export const projects = [
 
 export const studio = [
   {
+    id: 'lovybee',
+    title: 'LovyBee',
+    summary: 'Beauty and lifestyle storefront',
+    status: 'In development',
+  },
+  {
     id: 'himroots',
     title: 'Himroots Wellness',
-    summary: 'React · TypeScript · Static catalogue',
+    summary: 'Himalayan food and wellness storefront',
     status: 'In development',
   },
   {
     id: 'maurice',
     title: 'Maurice Appliances',
-    summary: 'Appliance catalogue · Product finder',
+    summary: '132 appliances across 11 categories',
     status: 'Live',
   },
   {
     id: 'boatlink',
-    title: 'Boat Link Medical (UAE)',
-    summary: '120+ SKUs · Zero-reload JS Filters',
+    title: 'Boat Link Medical',
+    summary: '100+ medical products · UAE catalogue',
     status: 'Live',
   },
   {
-    id: 'lovybee',
-    title: 'LovyBee',
-    summary: 'Next.js · TypeScript · Static storefront',
-    status: 'In development',
+    id: 'mauricesolar',
+    title: 'Maurice Solar',
+    summary: 'Solar sizing and savings calculator',
+    status: 'Live',
+  },
+  {
+    id: 'tryst',
+    title: 'Tryst ’26',
+    summary: 'Keshav Mahavidyalaya festival website',
+    status: 'Event ended',
   },
 ]
 
